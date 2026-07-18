@@ -1,4 +1,4 @@
-﻿# Lone Wolf Ashes
+# Lone Wolf Ashes
 **Level:** 2nd  
 **School:** Conjuration  
 **Casting Time:** 1 Action  

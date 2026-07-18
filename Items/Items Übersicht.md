@@ -3,6 +3,7 @@
 ## Waffen
 
 ### Besondere
+- [[Items/Weapons/Besondere/Golem Halberd|Golem Halberd]]
 - [[Items/Weapons/Besondere/Reduvia|Reduvia]]
 
 ### Legendäre
@@ -13,6 +14,7 @@
 - [[Items/Weapons/Normal/Uchigatana|Uchigatana]]
 
 ## Ashes of War
+- [[Items/Ashes of War/Charge Forth|Charge Forth]]
 - [[Items/Ashes of War/Reduvia Blood Blade|Reduvia Blood Blade]]
 - [[Items/Ashes of War/Unsheathe|Unsheathe]]
 
