@@ -1,2 +1,2 @@
-﻿# Location Template
+# Location Template
 

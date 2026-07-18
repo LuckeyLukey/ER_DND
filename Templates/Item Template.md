@@ -1,2 +1,2 @@
-﻿# Item Template
+# Item Template
 

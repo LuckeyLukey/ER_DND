@@ -1,0 +1,58 @@
+﻿{
+    "type":  "spell",
+    "name":  "Klänge des Wahns",
+    "version":  "A",
+    "spellLevel":  "1st",
+    "school":  "Evocation",
+    "castingTime":  {
+                        "amount":  1,
+                        "unit":  "Action"
+                    },
+    "components":  [
+                       "V",
+                       "S"
+                   ],
+    "range":  {
+                  "type":  "Ranged",
+                  "distance":  120
+              },
+    "duration":  {
+                     "type":  "Instantaneous"
+                 },
+    "description":  "You hurl a shrieking projectile of distorted sound at one creature or object within range. Make a ranged spell attack against the target. On a hit, the target takes 2d10 psychic damage.\n\nFrenzy. When you cast this spell, you gain 1 Frenzy stack. On a hit, the target also gains 1 Frenzy stack. If a creature\u0027s Frenzy stacks reach or exceed its individual Frenzy threshold, it immediately loses hit points equal to 25 percent of its maximum hit points, all of its Frenzy stacks reset to 0, and it is immune to further Frenzy triggers until the end of the combat. This hit point loss is not normal damage and ignores Armor Class, resistances, damage immunities, and temporary hit points. A player character\u0027s default Frenzy threshold is 5. Player characters can only reset Frenzy stacks at a Site of Grace unless Frenzy triggers or a specific effect removes them. Each enemy uses a Frenzy threshold set by the DM, usually based on its maximum hit points.\n\nA flammable object hit by this spell does not ignite unless the DM decides the object\u0027s nature or the scene makes that appropriate.",
+    "ritual":  false,
+    "atHigherLevelsScaling":  true,
+    "higherLevelScale":  "Spell Scale",
+    "classes":  [
+                    "Sorcerer",
+                    "Warlock",
+                    "Wizard"
+                ],
+    "attackType":  "Ranged",
+    "effectOnMiss":  "The spell deals no damage on a miss. The caster still gains 1 Frenzy stack when the spell is cast.",
+    "spellEffectTags":  [
+                            "Damage",
+                            "Psychic"
+                        ],
+    "spellModifiers":  [
+                           {
+                               "type":  "Damage",
+                               "subType":  "Psychic",
+                               "diceCount":  2,
+                               "dieType":  "d10",
+                               "durationUnit":  "",
+                               "usePrimaryStat":  false,
+                               "details":  "Psychic damage dealt by the projectile on a hit."
+                           }
+                       ],
+    "higherLevels":  [
+                         {
+                             "level":  1,
+                             "modifier":  "Damage - Psychic",
+                             "effect":  "Additional Points",
+                             "diceCount":  1,
+                             "dieType":  "d10",
+                             "details":  "Damage increases by 1d10 for each spell slot level above 1st."
+                         }
+                     ]
+}

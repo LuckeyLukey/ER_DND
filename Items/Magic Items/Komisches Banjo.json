@@ -1,0 +1,31 @@
+﻿{
+    "type":  "item",
+    "name":  "Komisches Banjo",
+    "version":  "A",
+    "rarity":  "Uncommon",
+    "requiresAttunement":  true,
+    "attunementDescription":  "creature",
+    "magicItemType":  "Wondrous Item",
+    "description":  "This worn banjo has warped strings and produces a melody that lingers in the mind with an unpleasant wrongness.\n\nWhile attuned to the Komisches Banjo, you can use an action and expend one spell slot of 1st level or higher to cast Klänge des Wahns from it. The number of times you can use this item is limited by your available spell slots.\n\nThe spell uses your spell attack bonus and spellcasting ability. If you do not have spell slots, you cannot use this property unless the DM decides otherwise.\n\nKlänge des Wahns follows the Frenzy rules. When you cast the spell, you gain 1 Frenzy stack. On a hit, the target also gains 1 Frenzy stack. Player characters can only reset Frenzy stacks at a Site of Grace unless Frenzy triggers or a specific effect removes them.",
+    "notes":  "Campaign item for casting Klänge des Wahns. Its only intended function is to let an attuned caster spend their own spell slots to cast the spell.",
+    "tags":  [
+                 "Wondrous Item",
+                 "Spellcasting",
+                 "Frenzy",
+                 "Homebrew"
+             ],
+    "actions":  [
+                    {
+                        "name":  "Cast Klänge des Wahns",
+                        "activation":  "Action",
+                        "description":  "You expend one spell slot of 1st level or higher and cast Klänge des Wahns from the Komisches Banjo. The spell uses your spell attack bonus and spellcasting ability."
+                    }
+                ],
+    "spells":  [
+                   {
+                       "name":  "Klänge des Wahns",
+                       "castAtLevel":  "1st",
+                       "details":  "You can cast Klänge des Wahns from the Komisches Banjo by expending one spell slot of 1st level or higher."
+                   }
+               ]
+}
