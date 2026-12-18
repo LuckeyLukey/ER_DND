@@ -1,4 +1,4 @@
-﻿# West Limgrave Küste
+# West Limgrave Küste
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 6
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/West Limgrave Küste]]
+## Map Presenter
+Präsentation `west-limgrave-kueste` (6 Bilder)
 
 

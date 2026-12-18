@@ -1,0 +1,9 @@
+[
+  {
+    "id": "limgrave",
+    "name": "Limgrave",
+    "map": "assets/maps/limgrave.png",
+    "featuredPresentationId": "intro",
+    "featuredLabel": "Intro"
+  }
+]

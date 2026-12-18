@@ -1,6 +1,5 @@
 # Limgrave Bestiary
 
-Quelle: Legacy/Bestiary.md
 
 ## Bosses
 - [[Tree Sentinel]]

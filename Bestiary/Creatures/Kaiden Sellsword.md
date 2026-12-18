@@ -32,5 +32,4 @@ Hit: 2d6 + 3 slashing damage.
 
 **Wild Swing.** Alle Kreaturen in 5 ft., DC 13 DEX Save oder 1d10 + 3 Schaden.
 
-Quelle: Legacy/Bestiary.md
 

@@ -1,4 +1,4 @@
-﻿# Stormcastle Front
+# Stormcastle Front
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 10
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Stormcastle Front]]
+## Map Presenter
+Präsentation `stormcastle-front` (10 Bilder)
 
 

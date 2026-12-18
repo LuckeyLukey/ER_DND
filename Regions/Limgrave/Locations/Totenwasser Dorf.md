@@ -1,4 +1,4 @@
-﻿# Totenwasser Dorf
+# Totenwasser Dorf
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 12
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Totenwasser Dorf]]
+## Map Presenter
+Präsentation `totenwasser-dorf` (12 Bilder)
 
 

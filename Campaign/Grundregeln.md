@@ -1,9 +1,8 @@
 # Grundregeln
 
-Quelle: Legacy/Grundregeln.md
 
 ## Allgemein
-- Die Kampagne wird durch Slides (Advanced Slides in Obsidian) mit Screenshots aus dem echten Spiel begleitet
+- Die Kampagne wird durch den Map Presenter mit Screenshots aus dem echten Spiel begleitet (Kampagnenordner: [[Map Presenter/Map Presenter Übersicht|Map Presenter]])
 - Runen sind die Hauptwährung, sie werden außerdem zum Leveln verwendet. Es sollten also in jeder Region genügend Runen sein damit alle auf das maximal mögliche Level für die Region kommen und sich immer noch diverse Items bei Händlern leisten können (unten nochmals die vorgesehenen Levels pro Region)
 - Man kann nicht über das vorgesehene Level pro Region kommen (zB Limgrave max Level: 3)
 - Long Rests können bei jedem Grace gemacht werden (das passiert ziemlich oft, zB vor einem Bosskampf oder bei wichtigen Wegpunkten)

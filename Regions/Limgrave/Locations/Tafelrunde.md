@@ -1,4 +1,4 @@
-﻿# Tafelrunde
+# Tafelrunde
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 9
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Tafelrunde]]
+## Map Presenter
+Präsentation `tafelrunde` (9 Bilder)
 
 

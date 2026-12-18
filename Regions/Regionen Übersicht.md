@@ -1,4 +1,4 @@
-﻿# Regionen Übersicht
+# Regionen Übersicht
 
 ## Altus Plateau
 
@@ -7,7 +7,6 @@
 ## Farum Azula
 
 ## Limgrave
-- [[Regions/Limgrave/Current Scene|Current Scene]]
 - [[Regions/Limgrave/Locations Übersicht|Locations Übersicht]]
 
 ## Liurnia

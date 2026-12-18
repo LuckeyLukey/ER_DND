@@ -1,4 +1,4 @@
-﻿# Höhle der Gestrandeten Hintereingang
+# Höhle der Gestrandeten Hintereingang
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 3
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Höhle der Gestrandeten Hintereingang]]
+## Map Presenter
+Präsentation `hoehle-der-gestrandeten-hintereingang` (3 Bilder)
 
 

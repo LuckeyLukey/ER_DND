@@ -32,5 +32,4 @@
 | Flying Dragon Agheel        | 3.500 |
 | Margit, the Fell Omen       | 5.000 |
 
-Quelle: Legacy/Bestiary.md
 

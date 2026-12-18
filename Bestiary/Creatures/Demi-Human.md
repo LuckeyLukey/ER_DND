@@ -29,5 +29,4 @@ CHA 6 (-2)
 **Club.** +4 to hit  
 Hit: 1d6 + 2 bludgeoning damage.
 
-Quelle: Legacy/Bestiary.md
 

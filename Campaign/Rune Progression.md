@@ -1,6 +1,5 @@
 # Rune Progression
 
-Quelle: Legacy/Grundregeln.md
 
 ## Levels pro Region
 

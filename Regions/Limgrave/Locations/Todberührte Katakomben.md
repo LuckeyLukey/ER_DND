@@ -16,7 +16,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 11
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Todberührte Katakomben]]
+## Map Presenter
+Präsentation `todberuehrte-katakomben` (11 Bilder)
 
 

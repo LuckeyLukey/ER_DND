@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 3
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Agheel See]]
+## Map Presenter
+Präsentation `agheel-see` (3 Bilder)
 
 

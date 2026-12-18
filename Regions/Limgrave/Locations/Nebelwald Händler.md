@@ -1,4 +1,4 @@
-﻿# Nebelwald Händler
+# Nebelwald Händler
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 1
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Nebelwald Händler]]
+## Map Presenter
+Präsentation `nebelwald-haendler` (1 Bilder)
 
 

@@ -5,3 +5,5 @@
 - [[Templates/Item Template|Item Template]]
 - [[Templates/Location Template|Location Template]]
 - [[Templates/NPC Template|NPC Template]]
+
+- [[Templates/Session Template|Session Template]]
