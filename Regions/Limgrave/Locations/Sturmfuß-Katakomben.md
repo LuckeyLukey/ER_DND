@@ -1,4 +1,4 @@
-﻿# Sturmfuß-Katakomben
+# Sturmfuß-Katakomben
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 9
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Sturmfuß-Katakomben]]
+## Map Presenter
+Präsentation `sturmfuss-katakomben` (9 Bilder)
 
 

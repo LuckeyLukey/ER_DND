@@ -1,4 +1,4 @@
-﻿# Boc der Schneider
+# Boc der Schneider
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 2
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Boc der Schneider]]
+## Map Presenter
+Präsentation `boc-der-schneider` (2 Bilder)
 
 

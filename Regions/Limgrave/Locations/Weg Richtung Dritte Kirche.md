@@ -1,4 +1,4 @@
-﻿# Weg Richtung Dritte Kirche
+# Weg Richtung Dritte Kirche
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 4
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Weg Richtung Dritte Kirche]]
+## Map Presenter
+Präsentation `weg-richtung-dritte-kirche` (4 Bilder)
 
 

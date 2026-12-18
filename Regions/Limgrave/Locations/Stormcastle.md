@@ -1,4 +1,4 @@
-﻿# Stormcastle
+# Stormcastle
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 4
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Stormcastle]]
+## Map Presenter
+Präsentation `stormcastle` (3 Bilder)
 
 

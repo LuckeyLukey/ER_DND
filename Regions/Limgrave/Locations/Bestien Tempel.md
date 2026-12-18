@@ -1,4 +1,4 @@
-﻿# Bestien Tempel
+# Bestien Tempel
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 5
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Bestien Tempel]]
+## Map Presenter
+Präsentation `bestien-tempel` (5 Bilder)
 
 

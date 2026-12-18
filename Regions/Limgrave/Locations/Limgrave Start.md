@@ -1,4 +1,4 @@
-﻿# Limgrave Start
+# Limgrave Start
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 9
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Limgrave Start]]
+## Map Presenter
+Präsentation `limgrave-start` (9 Bilder)
 
 

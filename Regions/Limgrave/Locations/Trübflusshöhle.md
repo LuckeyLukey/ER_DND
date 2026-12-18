@@ -1,4 +1,4 @@
-﻿# Trübflusshöhle
+# Trübflusshöhle
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 7
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Trübflusshöhle]]
+## Map Presenter
+Präsentation `truebflusshoehle` (7 Bilder)
 
 

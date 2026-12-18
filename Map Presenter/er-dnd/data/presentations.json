@@ -8,7 +8,7 @@
       "assets/presentations/agheel-see/002.webp",
       "assets/presentations/agheel-see/003.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Agheel See.md"
+    "source": "Regions/Limgrave/Locations/Agheel See.md"
   },
   {
     "id": "bestien-tempel",
@@ -21,7 +21,7 @@
       "assets/presentations/bestien-tempel/004.webp",
       "assets/presentations/bestien-tempel/005.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Bestien Tempel.md"
+    "source": "Regions/Limgrave/Locations/Bestien Tempel.md"
   },
   {
     "id": "boc-der-schneider",
@@ -31,7 +31,7 @@
       "assets/presentations/boc-der-schneider/001.webp",
       "assets/presentations/boc-der-schneider/002.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Boc der Schneider.md"
+    "source": "Regions/Limgrave/Locations/Boc der Schneider.md"
   },
   {
     "id": "dritte-kirche-von-marika",
@@ -42,7 +42,7 @@
       "assets/presentations/dritte-kirche-von-marika/002.webp",
       "assets/presentations/dritte-kirche-von-marika/003.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Dritte Kirche von Marika.md"
+    "source": "Regions/Limgrave/Locations/Dritte Kirche von Marika.md"
   },
   {
     "id": "fort-haight",
@@ -58,7 +58,7 @@
       "assets/presentations/fort-haight/007.webp",
       "assets/presentations/fort-haight/008.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Fort Haight.md"
+    "source": "Regions/Limgrave/Locations/Fort Haight.md"
   },
   {
     "id": "hainhoehle",
@@ -71,7 +71,7 @@
       "assets/presentations/hainhoehle/004.webp",
       "assets/presentations/hainhoehle/005.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Hainhöhle.md"
+    "source": "Regions/Limgrave/Locations/Hainhöhle.md"
   },
   {
     "id": "hochstrassen-hoehle",
@@ -90,7 +90,7 @@
       "assets/presentations/hochstrassen-hoehle/010.webp",
       "assets/presentations/hochstrassen-hoehle/011.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Hochstraßen-Höhle.md"
+    "source": "Regions/Limgrave/Locations/Hochstraßen-Höhle.md"
   },
   {
     "id": "hoehle-der-gestrandeten-hintereingang",
@@ -101,7 +101,7 @@
       "assets/presentations/hoehle-der-gestrandeten-hintereingang/002.webp",
       "assets/presentations/hoehle-der-gestrandeten-hintereingang/003.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Höhle der Gestrandeten Hintereingang.md"
+    "source": "Regions/Limgrave/Locations/Höhle der Gestrandeten Hintereingang.md"
   },
   {
     "id": "huette-des-kriegermeisters",
@@ -111,7 +111,7 @@
       "assets/presentations/huette-des-kriegermeisters/001.webp",
       "assets/presentations/huette-des-kriegermeisters/002.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Hütte des Kriegermeisters.md"
+    "source": "Regions/Limgrave/Locations/Hütte des Kriegermeisters.md"
   },
   {
     "id": "intro",
@@ -162,8 +162,7 @@
       "assets/presentations/intro/042.webp",
       "assets/presentations/intro/043.webp",
       "assets/presentations/intro/044.webp"
-    ],
-    "source": "Regions/Limgrave/Slides/Intro.md"
+    ]
   },
   {
     "id": "kuestenhoehle",
@@ -179,7 +178,7 @@
       "assets/presentations/kuestenhoehle/007.webp",
       "assets/presentations/kuestenhoehle/008.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Küstenhöhle.md"
+    "source": "Regions/Limgrave/Locations/Küstenhöhle.md"
   },
   {
     "id": "limgrave-start",
@@ -196,7 +195,7 @@
       "assets/presentations/limgrave-start/008.webp",
       "assets/presentations/limgrave-start/009.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Limgrave Start.md"
+    "source": "Regions/Limgrave/Locations/Limgrave Start.md"
   },
   {
     "id": "nebelwald-haendler",
@@ -205,7 +204,7 @@
     "slides": [
       "assets/presentations/nebelwald-haendler/001.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Nebelwald Händler.md"
+    "source": "Regions/Limgrave/Locations/Nebelwald Händler.md"
   },
   {
     "id": "nebelwald",
@@ -222,7 +221,7 @@
       "assets/presentations/nebelwald/008.webp",
       "assets/presentations/nebelwald/009.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Nebelwald.md"
+    "source": "Regions/Limgrave/Locations/Nebelwald.md"
   },
   {
     "id": "niederer-erdenbaum-aufzug",
@@ -234,7 +233,7 @@
       "assets/presentations/niederer-erdenbaum-aufzug/003.webp",
       "assets/presentations/niederer-erdenbaum-aufzug/004.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Niederer Erdenbaum Aufzug.md"
+    "source": "Regions/Limgrave/Locations/Niederer Erdenbaum Aufzug.md"
   },
   {
     "id": "ruine-des-wegpunkts",
@@ -249,7 +248,7 @@
       "assets/presentations/ruine-des-wegpunkts/006.webp",
       "assets/presentations/ruine-des-wegpunkts/007.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Ruine des Wegpunkts.md"
+    "source": "Regions/Limgrave/Locations/Ruine des Wegpunkts.md"
   },
   {
     "id": "siegelgefaengnis-des-bluthundes",
@@ -260,7 +259,7 @@
       "assets/presentations/siegelgefaengnis-des-bluthundes/002.webp",
       "assets/presentations/siegelgefaengnis-des-bluthundes/003.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Siegelgefängnis des Bluthundes.md"
+    "source": "Regions/Limgrave/Locations/Siegelgefängnis des Bluthundes.md"
   },
   {
     "id": "stormcastle-front",
@@ -278,7 +277,7 @@
       "assets/presentations/stormcastle-front/009.webp",
       "assets/presentations/stormcastle-front/010.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Stormcastle Front.md"
+    "source": "Regions/Limgrave/Locations/Stormcastle Front.md"
   },
   {
     "id": "stormcastle",
@@ -289,7 +288,7 @@
       "assets/presentations/stormcastle/002.webp",
       "assets/presentations/stormcastle/003.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Stormcastle.md"
+    "source": "Regions/Limgrave/Locations/Stormcastle.md"
   },
   {
     "id": "sturmfuss-katakomben",
@@ -306,7 +305,7 @@
       "assets/presentations/sturmfuss-katakomben/008.webp",
       "assets/presentations/sturmfuss-katakomben/009.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Sturmfuß-Katakomben.md"
+    "source": "Regions/Limgrave/Locations/Sturmfuß-Katakomben.md"
   },
   {
     "id": "sturmhuegel-siegelgefaengnis",
@@ -316,7 +315,7 @@
       "assets/presentations/sturmhuegel-siegelgefaengnis/001.webp",
       "assets/presentations/sturmhuegel-siegelgefaengnis/002.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Sturmhügel Siegelgefängnis.md"
+    "source": "Regions/Limgrave/Locations/Sturmhügel Siegelgefängnis.md"
   },
   {
     "id": "tafelrunde",
@@ -333,7 +332,7 @@
       "assets/presentations/tafelrunde/008.webp",
       "assets/presentations/tafelrunde/009.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Tafelrunde.md"
+    "source": "Regions/Limgrave/Locations/Tafelrunde.md"
   },
   {
     "id": "todberuehrte-katakomben",
@@ -352,7 +351,7 @@
       "assets/presentations/todberuehrte-katakomben/010.webp",
       "assets/presentations/todberuehrte-katakomben/011.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Todberührte Katakomben.md"
+    "source": "Regions/Limgrave/Locations/Todberührte Katakomben.md"
   },
   {
     "id": "totenwasser-dorf",
@@ -372,7 +371,7 @@
       "assets/presentations/totenwasser-dorf/011.webp",
       "assets/presentations/totenwasser-dorf/012.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Totenwasser Dorf.md"
+    "source": "Regions/Limgrave/Locations/Totenwasser Dorf.md"
   },
   {
     "id": "truebflusshoehle",
@@ -387,7 +386,7 @@
       "assets/presentations/truebflusshoehle/006.webp",
       "assets/presentations/truebflusshoehle/007.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Trübflusshöhle.md"
+    "source": "Regions/Limgrave/Locations/Trübflusshöhle.md"
   },
   {
     "id": "truebflusskatakomben",
@@ -401,7 +400,7 @@
       "assets/presentations/truebflusskatakomben/005.webp",
       "assets/presentations/truebflusskatakomben/006.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Trübflusskatakomben.md"
+    "source": "Regions/Limgrave/Locations/Trübflusskatakomben.md"
   },
   {
     "id": "tunnel-von-limgrave",
@@ -417,7 +416,7 @@
       "assets/presentations/tunnel-von-limgrave/007.webp",
       "assets/presentations/tunnel-von-limgrave/008.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Tunnel von Limgrave.md"
+    "source": "Regions/Limgrave/Locations/Tunnel von Limgrave.md"
   },
   {
     "id": "verbrannte-ruinen",
@@ -430,7 +429,7 @@
       "assets/presentations/verbrannte-ruinen/004.webp",
       "assets/presentations/verbrannte-ruinen/005.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Verbrannte Ruinen.md"
+    "source": "Regions/Limgrave/Locations/Verbrannte Ruinen.md"
   },
   {
     "id": "weg-richtung-dritte-kirche",
@@ -442,7 +441,7 @@
       "assets/presentations/weg-richtung-dritte-kirche/003.webp",
       "assets/presentations/weg-richtung-dritte-kirche/004.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Weg Richtung Dritte Kirche.md"
+    "source": "Regions/Limgrave/Locations/Weg Richtung Dritte Kirche.md"
   },
   {
     "id": "wegpunkt-ruinen",
@@ -459,7 +458,7 @@
       "assets/presentations/wegpunkt-ruinen/008.webp",
       "assets/presentations/wegpunkt-ruinen/009.webp"
     ],
-    "source": "Regions/Limgrave/Slides/Wegpunkt Ruinen.md"
+    "source": "Regions/Limgrave/Locations/Wegpunkt Ruinen.md"
   },
   {
     "id": "west-limgrave-kueste",
@@ -473,7 +472,7 @@
       "assets/presentations/west-limgrave-kueste/005.webp",
       "assets/presentations/west-limgrave-kueste/006.webp"
     ],
-    "source": "Regions/Limgrave/Slides/West Limgrave Küste.md"
+    "source": "Regions/Limgrave/Locations/West Limgrave Küste.md"
   },
   {
     "id": "west-limgrave-weg-nach-osten",
@@ -489,6 +488,6 @@
       "assets/presentations/west-limgrave-weg-nach-osten/007.webp",
       "assets/presentations/west-limgrave-weg-nach-osten/008.webp"
     ],
-    "source": "Regions/Limgrave/Slides/West Limgrave Weg nach Osten.md"
+    "source": "Regions/Limgrave/Locations/West Limgrave Weg nach Osten.md"
   }
 ]

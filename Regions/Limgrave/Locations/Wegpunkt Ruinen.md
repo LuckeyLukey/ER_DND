@@ -1,4 +1,4 @@
-﻿# Wegpunkt Ruinen
+# Wegpunkt Ruinen
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 9
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Wegpunkt Ruinen]]
+## Map Presenter
+Präsentation `wegpunkt-ruinen` (9 Bilder)
 
 

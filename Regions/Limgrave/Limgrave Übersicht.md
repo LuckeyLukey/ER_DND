@@ -1,7 +1,6 @@
 # Limgrave Übersicht
 
 ## Steuerung
-- [[Regions/Limgrave/Current Scene|Current Scene]]
 - [[Regions/Limgrave/Locations Übersicht|Locations Übersicht]]
 
 ## Locations
@@ -37,39 +36,6 @@
 - [[Regions/Limgrave/Locations/West Limgrave Küste|West Limgrave Küste]]
 - [[Regions/Limgrave/Locations/West Limgrave Weg nach Osten|West Limgrave Weg nach Osten]]
 
-## Slides
-- [[Regions/Limgrave/Slides/Agheel See|Agheel See]]
-- [[Regions/Limgrave/Slides/Bestien Tempel|Bestien Tempel]]
-- [[Regions/Limgrave/Slides/Boc der Schneider|Boc der Schneider]]
-- [[Regions/Limgrave/Slides/Dritte Kirche von Marika|Dritte Kirche von Marika]]
-- [[Regions/Limgrave/Slides/Fort Haight|Fort Haight]]
-- [[Regions/Limgrave/Slides/Hainhöhle|Hainhöhle]]
-- [[Regions/Limgrave/Slides/Hochstraßen-Höhle|Hochstraßen-Höhle]]
-- [[Regions/Limgrave/Slides/Höhle der Gestrandeten Hintereingang|Höhle der Gestrandeten Hintereingang]]
-- [[Regions/Limgrave/Slides/Hütte des Kriegermeisters|Hütte des Kriegermeisters]]
-- [[Regions/Limgrave/Slides/Intro|Intro]]
-- [[Regions/Limgrave/Slides/Küstenhöhle|Küstenhöhle]]
-- [[Regions/Limgrave/Slides/Limgrave Start|Limgrave Start]]
-- [[Regions/Limgrave/Slides/Nebelwald Händler|Nebelwald Händler]]
-- [[Regions/Limgrave/Slides/Nebelwald|Nebelwald]]
-- [[Regions/Limgrave/Slides/Niederer Erdenbaum Aufzug|Niederer Erdenbaum Aufzug]]
-- [[Regions/Limgrave/Slides/Ruine des Wegpunkts|Ruine des Wegpunkts]]
-- [[Regions/Limgrave/Slides/Siegelgefängnis des Bluthundes|Siegelgefängnis des Bluthundes]]
-- [[Regions/Limgrave/Slides/Stormcastle Front|Stormcastle Front]]
-- [[Regions/Limgrave/Slides/Stormcastle|Stormcastle]]
-- [[Regions/Limgrave/Slides/Sturmfuß-Katakomben|Sturmfuß-Katakomben]]
-- [[Regions/Limgrave/Slides/Sturmhügel Siegelgefängnis|Sturmhügel Siegelgefängnis]]
-- [[Regions/Limgrave/Slides/Tafelrunde|Tafelrunde]]
-- [[Regions/Limgrave/Slides/Todberührte Katakomben|Todberührte Katakomben]]
-- [[Regions/Limgrave/Slides/Totenwasser Dorf|Totenwasser Dorf]]
-- [[Regions/Limgrave/Slides/Trübflusshöhle|Trübflusshöhle]]
-- [[Regions/Limgrave/Slides/Trübflusskatakomben|Trübflusskatakomben]]
-- [[Regions/Limgrave/Slides/Tunnel von Limgrave|Tunnel von Limgrave]]
-- [[Regions/Limgrave/Slides/Verbrannte Ruinen|Verbrannte Ruinen]]
-- [[Regions/Limgrave/Slides/Weg Richtung Dritte Kirche|Weg Richtung Dritte Kirche]]
-- [[Regions/Limgrave/Slides/Wegpunkt Ruinen|Wegpunkt Ruinen]]
-- [[Regions/Limgrave/Slides/West Limgrave Küste|West Limgrave Küste]]
-- [[Regions/Limgrave/Slides/West Limgrave Weg nach Osten|West Limgrave Weg nach Osten]]
 
 ## Bilderordner
 - Agheel See (3 Bilder)

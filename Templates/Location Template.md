@@ -26,5 +26,5 @@
 ## Hinweise für den DM
 - 
 
-## Slides
-![[Regions/Limgrave/Slides/NAME]]
+## Map Presenter
+Präsentation `id`

@@ -1,4 +1,4 @@
-﻿# Trübflusskatakomben
+# Trübflusskatakomben
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 6
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Trübflusskatakomben]]
+## Map Presenter
+Präsentation `truebflusskatakomben` (6 Bilder)
 
 

@@ -1,4 +1,4 @@
-﻿# Verbrannte Ruinen
+# Verbrannte Ruinen
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 5
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Verbrannte Ruinen]]
+## Map Presenter
+Präsentation `verbrannte-ruinen` (5 Bilder)
 
 
