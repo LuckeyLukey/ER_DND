@@ -1,6 +1,5 @@
 # Grundregeln
 
-Quelle: Legacy/Grundregeln.md
 
 ## Allgemein
 - Die Kampagne wird durch Slides (Advanced Slides in Obsidian) mit Screenshots aus dem echten Spiel begleitet

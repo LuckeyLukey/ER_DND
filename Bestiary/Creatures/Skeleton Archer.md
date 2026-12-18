@@ -25,5 +25,4 @@ CHA 5 (-3)
 **Shortbow.** *Ranged Weapon Attack:* +4 to hit, range 80/320 ft.  
 Hit: 1d6 + 2 piercing damage.
 
-Quelle: Legacy/Bestiary.md
 

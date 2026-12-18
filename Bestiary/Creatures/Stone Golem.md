@@ -34,5 +34,4 @@ Hit: 2d10 + 5 bludgeoning damage.
 **Laser Beam (Recharge 5–6).** 60-ft. Linie, DC 15 DEX Save  
 Hit: 4d10 force damage.
 
-Quelle: Legacy/Bestiary.md
 

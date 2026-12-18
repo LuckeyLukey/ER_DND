@@ -251,5 +251,4 @@ Und bewahrt die Erinnerung an diejenigen, die längst vergessen wurden.
 
 Dadurch wird Kale zu einer der menschlichsten Figuren der gesamten Geschichte.
 
-Quelle: Legacy/NPCs.md
 

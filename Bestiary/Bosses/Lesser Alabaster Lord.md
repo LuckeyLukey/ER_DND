@@ -35,5 +35,4 @@ Hit: 2d8 force damage.
 
 **Gravitic Crush.** Ziel innerhalb 30 ft. macht DC 13 CON Save oder nimmt 3d6 force damage.
 
-Quelle: Legacy/Bestiary.md
 

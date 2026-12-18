@@ -241,5 +241,4 @@ Er wollte nur eines sein:
 
 Und genau das machte sein Schicksal unmöglich.
 
-Quelle: Legacy/NPCs.md
 

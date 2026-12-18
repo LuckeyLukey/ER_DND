@@ -39,5 +39,4 @@ Hit: 3d6 necrotic damage.
 
 **Ghost Drift.** Bewegt sich ohne Opportunity Attacks.
 
-Quelle: Legacy/Bestiary.md
 

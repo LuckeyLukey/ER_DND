@@ -261,5 +261,4 @@ Am Ende stirbt er, ohne sein Ziel zu erreichen.
 
 Doch durch die Spieler erhält er die Hoffnung, dass wenigstens andere nicht denselben Weg gehen werden.
 
-Quelle: Legacy/NPCs.md
 

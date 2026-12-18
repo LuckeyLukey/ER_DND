@@ -33,5 +33,4 @@ Hit: 1d8 + 3 slashing damage.
 
 **Leap Attack.** Springt bis zu 20 ft., +1d8 Schaden.
 
-Quelle: Legacy/Bestiary.md
 

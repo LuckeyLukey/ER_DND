@@ -42,5 +42,4 @@ Hit: 2d6 + 4 slashing damage.
 
 **Feint.** Ziel hat Nachteil auf nächsten Angriff.
 
-Quelle: Legacy/Bestiary.md
 

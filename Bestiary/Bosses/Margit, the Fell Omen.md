@@ -53,5 +53,4 @@ Hit: 2d6 force damage.
 **Dagger Throw.** Führt einen Spectral Dagger Angriff aus.  
 **Quick Step.** Bewegt sich ohne Opportunity Attacks.
 
-Quelle: Legacy/Bestiary.md
 

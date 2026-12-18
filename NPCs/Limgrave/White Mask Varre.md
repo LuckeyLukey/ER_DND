@@ -233,5 +233,4 @@ Doch anstatt Freiheit zu finden, unterwarf er sich einer anderen Form von Fanati
 
 Er tauschte einen Herrn lediglich gegen einen anderen aus.
 
-Quelle: Legacy/NPCs.md
 

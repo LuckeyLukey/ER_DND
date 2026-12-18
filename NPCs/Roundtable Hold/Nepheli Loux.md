@@ -264,5 +264,4 @@ Am Ende wird sie zu etwas, das in den Lands Between selten geworden ist:
 
 > Eine Herrscherin, die ihr Volk tatsächlich beschützen möchte.
 
-Quelle: Legacy/NPCs.md
 

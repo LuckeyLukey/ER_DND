@@ -36,5 +36,4 @@ Hit: 2d8 + 5 bludgeoning damage.
 
 **Ground Slam (Recharge 5–6).** 10 ft. Radius, DC 15 DEX Save oder 3d8 damage + prone.
 
-Quelle: Legacy/Bestiary.md
 

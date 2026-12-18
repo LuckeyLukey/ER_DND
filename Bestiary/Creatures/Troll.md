@@ -33,5 +33,4 @@ Hit: 2d6 + 4 bludgeoning damage.
 
 **Stomp.** Alle Kreaturen in 5 ft. müssen DC 14 DEX Save bestehen oder werden prone.
 
-Quelle: Legacy/Bestiary.md
 

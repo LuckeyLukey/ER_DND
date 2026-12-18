@@ -238,5 +238,4 @@ Doch bevor er die Wahrheit über deren Ursprung erfahren kann, wird er von dem K
 
 Er stirbt überzeugt davon, das Richtige getan zu haben – ohne jemals das ganze Bild gesehen zu haben.
 
-Quelle: Legacy/NPCs.md
 

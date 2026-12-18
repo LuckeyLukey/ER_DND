@@ -170,5 +170,4 @@ Sobald die Spieler die Macht der Frenzied Flame akzeptieren.
 
 > „Ich werde dir Destined Death bringen.“
 
-Quelle: Legacy/NPCs.md
 

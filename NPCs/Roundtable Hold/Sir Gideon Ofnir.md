@@ -188,5 +188,4 @@ Am Ende scheitert er genau daran.
 
 Er hat alles gelernt – außer daran zu glauben, dass die Welt noch gerettet werden kann.
 
-Quelle: Legacy/NPCs.md
 

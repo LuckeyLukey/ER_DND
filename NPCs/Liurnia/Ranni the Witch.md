@@ -240,5 +240,4 @@ um einer Ordnung zu entkommen, die sie niemals selbst gewählt hatte.
 
 Am Ende erreicht sie ihr Ziel – doch nur, indem sie sich für immer von der Welt entfernt, die sie retten wollte.
 
-Quelle: Legacy/NPCs.md
 

@@ -247,5 +247,4 @@ Doch genau diese Wahrheit kostet ihn letztlich sein Leben.
 
 Sein Vermächtnis besteht darin, dass die Spieler seine Suche fortführen.
 
-Quelle: Legacy/NPCs.md
 

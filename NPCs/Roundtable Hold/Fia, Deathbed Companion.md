@@ -262,5 +262,4 @@ Sie opfert ihr Leben für Menschen, die die meisten Bewohner der Welt lieber ver
 
 Am Ende stirbt sie in dem Glauben, dass selbst die Verlorensten einen Platz in der Welt verdienen.
 
-Quelle: Legacy/NPCs.md
 

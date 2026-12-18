@@ -29,5 +29,4 @@ CHA 6 (-2)
 **Bite.** *Melee Weapon Attack:* +4 to hit  
 Hit: 2d4 + 2 piercing damage. Ziel muss DC 11 STR Save bestehen oder wird prone.
 
-Quelle: Legacy/Bestiary.md
 

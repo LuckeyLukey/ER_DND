@@ -246,5 +246,4 @@ Die Macht, der sie ihr Leben gewidmet hat, antwortet längst nicht mehr.
 
 Sie bleibt bis zuletzt eine treue Dienerin einer Ordnung, die bereits begonnen hat zu zerfallen.
 
-Quelle: Legacy/NPCs.md
 

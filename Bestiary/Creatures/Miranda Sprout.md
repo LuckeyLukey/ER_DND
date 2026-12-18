@@ -60,5 +60,4 @@ Hit: 2d6 + 2 bludgeoning damage.
 **Toxic Bloom.** DC 13 CON Save  
 Hit: 4d6 poison damage (halb bei Erfolg).
 
-Quelle: Legacy/Bestiary.md
 
