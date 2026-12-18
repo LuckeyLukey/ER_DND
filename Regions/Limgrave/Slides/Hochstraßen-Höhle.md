@@ -13,25 +13,25 @@ margin: 0
 }
 </style>
 
-![[Regions/Limgrave/Images/Hochstraßen-Höhle/Folie126_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/hochstrassen-hoehle/001.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Hochstraßen-Höhle/Folie127_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/hochstrassen-hoehle/002.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Hochstraßen-Höhle/Folie128_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/hochstrassen-hoehle/003.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Hochstraßen-Höhle/Folie129_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/hochstrassen-hoehle/004.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Hochstraßen-Höhle/Folie130_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/hochstrassen-hoehle/005.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Hochstraßen-Höhle/Folie131_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/hochstrassen-hoehle/006.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Hochstraßen-Höhle/Folie132_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/hochstrassen-hoehle/007.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Hochstraßen-Höhle/Folie133_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/hochstrassen-hoehle/008.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Hochstraßen-Höhle/Folie134_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/hochstrassen-hoehle/009.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Hochstraßen-Höhle/Folie135_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/hochstrassen-hoehle/010.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Hochstraßen-Höhle/Folie136_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/hochstrassen-hoehle/011.webp|1280]]
 

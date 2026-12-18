@@ -13,21 +13,21 @@ margin: 0
 }
 </style>
 
-![[Regions/Limgrave/Images/Tafelrunde/Folie90_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/tafelrunde/001.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Tafelrunde/Folie91_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/tafelrunde/002.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Tafelrunde/Folie92_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/tafelrunde/003.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Tafelrunde/Folie93_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/tafelrunde/004.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Tafelrunde/Folie94_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/tafelrunde/005.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Tafelrunde/Folie95_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/tafelrunde/006.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Tafelrunde/Folie96_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/tafelrunde/007.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Tafelrunde/Folie97_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/tafelrunde/008.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Tafelrunde/Folie98_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/tafelrunde/009.webp|1280]]
 

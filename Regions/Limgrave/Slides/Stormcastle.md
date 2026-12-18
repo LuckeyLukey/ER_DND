@@ -13,9 +13,9 @@ margin: 0
 }
 </style>
 
-![[Regions/Limgrave/Images/Stormcastle/Folie73_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/stormcastle/001.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Stormcastle/Folie74_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/stormcastle/002.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Stormcastle/Folie75_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/stormcastle/003.webp|1280]]
 

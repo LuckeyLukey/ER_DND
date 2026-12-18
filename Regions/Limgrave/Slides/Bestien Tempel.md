@@ -13,13 +13,13 @@ margin: 0
 }
 </style>
 
-![[Regions/Limgrave/Images/Bestien Tempel/Folie191_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/bestien-tempel/001.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Bestien Tempel/Folie192_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/bestien-tempel/002.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Bestien Tempel/Folie193_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/bestien-tempel/003.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Bestien Tempel/Folie194_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/bestien-tempel/004.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Bestien Tempel/Folie195_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/bestien-tempel/005.webp|1280]]
 

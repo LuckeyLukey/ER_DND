@@ -13,5 +13,5 @@ margin: 0
 }
 </style>
 
-![[Regions/Limgrave/Images/Nebelwald Händler/Folie218_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/nebelwald-haendler/001.webp|1280]]
 

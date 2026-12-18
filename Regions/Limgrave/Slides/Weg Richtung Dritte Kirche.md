@@ -13,11 +13,11 @@ margin: 0
 }
 </style>
 
-![[Regions/Limgrave/Images/Weg Richtung Dritte Kirche/Folie201_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/weg-richtung-dritte-kirche/001.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Weg Richtung Dritte Kirche/Folie202_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/weg-richtung-dritte-kirche/002.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Weg Richtung Dritte Kirche/Folie203_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/weg-richtung-dritte-kirche/003.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Weg Richtung Dritte Kirche/Folie204_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/weg-richtung-dritte-kirche/004.webp|1280]]
 

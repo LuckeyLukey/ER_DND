@@ -9,5 +9,6 @@
 - [[Spells/Zauber Übersicht|Spells]]
 - [[Regions/Regionen Übersicht|Regions]]
 - [[Handouts/Handouts Übersicht|Handouts]]
+- [[Map Presenter/Map Presenter Übersicht|Map Presenter]]
 - [[Templates/Templates Übersicht|Templates]]
 

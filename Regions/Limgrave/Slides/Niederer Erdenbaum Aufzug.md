@@ -13,11 +13,11 @@ margin: 0
 }
 </style>
 
-![[Regions/Limgrave/Images/Niederer Erdenbaum Aufzug/Folie214_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/niederer-erdenbaum-aufzug/001.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Niederer Erdenbaum Aufzug/Folie215_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/niederer-erdenbaum-aufzug/002.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Niederer Erdenbaum Aufzug/Folie216_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/niederer-erdenbaum-aufzug/003.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Niederer Erdenbaum Aufzug/Folie217_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/niederer-erdenbaum-aufzug/004.webp|1280]]
 

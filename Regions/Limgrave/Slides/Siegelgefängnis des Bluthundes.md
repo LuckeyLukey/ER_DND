@@ -13,9 +13,9 @@ margin: 0
 }
 </style>
 
-![[Regions/Limgrave/Images/Siegelgefängnis des Bluthundes/Folie169_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/siegelgefaengnis-des-bluthundes/001.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Siegelgefängnis des Bluthundes/Folie170_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/siegelgefaengnis-des-bluthundes/002.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Siegelgefängnis des Bluthundes/Folie171_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/siegelgefaengnis-des-bluthundes/003.webp|1280]]
 

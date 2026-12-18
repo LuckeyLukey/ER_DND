@@ -13,7 +13,7 @@ margin: 0
 }
 </style>
 
-![[Regions/Limgrave/Images/Hütte des Kriegermeisters/Folie113_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/huette-des-kriegermeisters/001.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Hütte des Kriegermeisters/Folie114_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/huette-des-kriegermeisters/002.webp|1280]]
 

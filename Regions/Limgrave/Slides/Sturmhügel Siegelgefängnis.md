@@ -13,7 +13,7 @@ margin: 0
 }
 </style>
 
-![[Regions/Limgrave/Images/Sturmhügel Siegelgefängnis/Folie143_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/sturmhuegel-siegelgefaengnis/001.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Sturmhügel Siegelgefängnis/Folie144_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/sturmhuegel-siegelgefaengnis/002.webp|1280]]
 

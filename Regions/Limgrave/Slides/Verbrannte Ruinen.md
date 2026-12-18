@@ -13,13 +13,13 @@ margin: 0
 }
 </style>
 
-![[Regions/Limgrave/Images/Verbrannte Ruinen/Folie153_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/verbrannte-ruinen/001.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Verbrannte Ruinen/Folie154_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/verbrannte-ruinen/002.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Verbrannte Ruinen/Folie155_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/verbrannte-ruinen/003.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Verbrannte Ruinen/Folie156_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/verbrannte-ruinen/004.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Verbrannte Ruinen/Folie157_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/verbrannte-ruinen/005.webp|1280]]
 

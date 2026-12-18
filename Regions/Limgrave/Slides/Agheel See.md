@@ -13,10 +13,10 @@ margin: 0
 }
 </style>
 
-![[Regions/Limgrave/Images/Agheel See/Folie158_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/agheel-see/001.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Agheel See/Folie159_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/agheel-see/002.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Agheel See/Folie160_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/agheel-see/003.webp|1280]]
 
 %% NPC: [[NPCs/Limgrave/Bloody Finger Hunter Yura|Yura]] %%

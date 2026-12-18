@@ -13,9 +13,9 @@ margin: 0
 }
 </style>
 
-![[Regions/Limgrave/Images/Höhle der Gestrandeten Hintereingang/Folie234_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/hoehle-der-gestrandeten-hintereingang/001.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Höhle der Gestrandeten Hintereingang/Folie235_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/hoehle-der-gestrandeten-hintereingang/002.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Höhle der Gestrandeten Hintereingang/Folie236_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/hoehle-der-gestrandeten-hintereingang/003.webp|1280]]
 

@@ -13,21 +13,21 @@ margin: 0
 }
 </style>
 
-![[Regions/Limgrave/Images/Wegpunkt Ruinen/Folie54_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/wegpunkt-ruinen/001.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Wegpunkt Ruinen/Folie55_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/wegpunkt-ruinen/002.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Wegpunkt Ruinen/Folie56_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/wegpunkt-ruinen/003.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Wegpunkt Ruinen/Folie57_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/wegpunkt-ruinen/004.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Wegpunkt Ruinen/Folie58_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/wegpunkt-ruinen/005.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Wegpunkt Ruinen/Folie59_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/wegpunkt-ruinen/006.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Wegpunkt Ruinen/Folie60_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/wegpunkt-ruinen/007.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Wegpunkt Ruinen/Folie61_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/wegpunkt-ruinen/008.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Wegpunkt Ruinen/Folie62_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/wegpunkt-ruinen/009.webp|1280]]
 

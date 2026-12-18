@@ -13,15 +13,15 @@ margin: 0
 }
 </style>
 
-![[Regions/Limgrave/Images/West Limgrave Küste/Folie84_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/west-limgrave-kueste/001.webp|1280]]
 ---
-![[Regions/Limgrave/Images/West Limgrave Küste/Folie85_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/west-limgrave-kueste/002.webp|1280]]
 ---
-![[Regions/Limgrave/Images/West Limgrave Küste/Folie86_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/west-limgrave-kueste/003.webp|1280]]
 ---
-![[Regions/Limgrave/Images/West Limgrave Küste/Folie87_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/west-limgrave-kueste/004.webp|1280]]
 ---
-![[Regions/Limgrave/Images/West Limgrave Küste/Folie88_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/west-limgrave-kueste/005.webp|1280]]
 ---
-![[Regions/Limgrave/Images/West Limgrave Küste/Folie89_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/west-limgrave-kueste/006.webp|1280]]
 

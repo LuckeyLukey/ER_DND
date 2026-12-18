@@ -13,7 +13,7 @@ margin: 0
 }
 </style>
 
-![[Regions/Limgrave/Images/Boc der Schneider/Folie199_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/boc-der-schneider/001.webp|1280]]
 ---
-![[Regions/Limgrave/Images/Boc der Schneider/Folie200_result.webp|1280]]
+![[Map Presenter/er-dnd/assets/presentations/boc-der-schneider/002.webp|1280]]
 
