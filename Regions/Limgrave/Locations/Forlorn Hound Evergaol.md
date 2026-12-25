@@ -10,6 +10,8 @@ Folienanzahl in der ursprünglichen PowerPoint: 3
 
 ## Loot
 
+- [[Bloodhound's Fang]] mit [[Bloodhound's Finesse]] (Drop von [[Bestiary/Bosses/Bloodhound Knight Darriwil|Bloodhound Knight Darriwil]])
+
 ## Runes
 
 ## Hinweise für den DM

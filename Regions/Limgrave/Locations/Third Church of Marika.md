@@ -10,6 +10,8 @@ Folienanzahl in der ursprünglichen PowerPoint: 3
 
 ## Loot
 
+- [[Flask of Wondrous Physick]] und [[Crimson Crystal Tear]]
+
 ## Runes
 
 ## Hinweise für den DM

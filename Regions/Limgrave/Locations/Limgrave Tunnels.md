@@ -10,6 +10,8 @@ Folienanzahl in der ursprünglichen PowerPoint: 8
 
 ## Loot
 
+- [[Small Smithing Stone]]
+
 ## Runes
 
 ## Hinweise für den DM

@@ -11,6 +11,8 @@ Folienanzahl in der ursprünglichen PowerPoint: 7
 ## Loot
 
 - [[Glintstone Pebble]] (bei Sorceress Sellen im Keller zu kaufen)
+- [[Glintstone Arc]] und [[Glintstone Stars]] (bei Sorceress Sellen im Keller zu kaufen)
+- [[Great Glintstone Shard]] (bei Sorceress Sellen, sobald sie die Academy Scroll hat)
 
 ## Runes
 

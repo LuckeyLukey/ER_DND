@@ -11,6 +11,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 8
 ## Loot
 
 - [[Erdsteel Dagger]] (Belohnung von [[NPCs/Limgrave/Kenneth Haight|Kenneth Haight]] für die Rückeroberung)
+- [[Dectus Medallion (Left)]] (oben im Turm)
 
 ## Runes
 
