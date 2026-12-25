@@ -5,6 +5,7 @@
 **Range:** 30 ft  
 **Components:** V, S  
 **Duration:** Concentration, up to 10 minutes  
+**Location:** [[Regions/Limgrave/Locations/Stormveil Castle Front|Stormveil Castle Front]] (Stormhill Shack, given by Roderika)  
 
 You summon a spectral jellyfish spirit that aids you in battle.
 

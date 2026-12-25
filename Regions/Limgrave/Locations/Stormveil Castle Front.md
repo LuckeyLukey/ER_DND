@@ -10,6 +10,8 @@ Folienanzahl in der ursprünglichen PowerPoint: 10
 
 ## Loot
 
+- [[Spirit Jellyfish Ashes]] (von Roderika in der Stormhill Shack)
+
 ## Runes
 
 ## Hinweise für den DM

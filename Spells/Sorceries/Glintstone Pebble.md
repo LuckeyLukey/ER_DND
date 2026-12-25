@@ -7,6 +7,7 @@ Source: Example sorcery for the Elden Ring DnD spell system
 - Spell Type: Sorcery
 - School: Glintstone
 - Recommended Region: Limgrave
+- Location: [[Regions/Limgrave/Locations/Waypoint Ruins|Waypoint Ruins]] (sold by Sorceress Sellen in the cellar)
 - Available from: Character Level 1
 - Activation: Action
 

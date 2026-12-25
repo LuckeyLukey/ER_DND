@@ -10,6 +10,8 @@ Folienanzahl in der ursprünglichen PowerPoint: 9
 
 ## Loot
 
+- [[Lone Wolf Ashes]] (von [[NPCs/Liurnia/Ranni the Witch|Renna]] in der Church of Elleh, zusammen mit der Spirit Calling Bell)
+
 ## Runes
 
 ## Hinweise für den DM

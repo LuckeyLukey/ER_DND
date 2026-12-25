@@ -5,6 +5,7 @@
 **Range:** 30 ft  
 **Components:** V, S  
 **Duration:** Concentration, up to 10 minutes  
+**Location:** [[Regions/Limgrave/Locations/Limgrave Start|Limgrave Start]] (Church of Elleh, given by [[NPCs/Liurnia/Ranni the Witch|Renna]] together with the Spirit Calling Bell)  
 
 You summon three spectral wolves that hunt as a pack.
 
