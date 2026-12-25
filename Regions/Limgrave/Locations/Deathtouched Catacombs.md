@@ -17,6 +17,6 @@ Folienanzahl in der ursprünglichen PowerPoint: 11
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `todberuehrte-katakomben` (11 Bilder)
+Präsentation `deathtouched-catacombs` (11 Bilder)
 
 

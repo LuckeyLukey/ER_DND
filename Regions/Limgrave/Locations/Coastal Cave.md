@@ -15,6 +15,6 @@ Folienanzahl in der ursprünglichen PowerPoint: 8
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `kuestenhoehle` (8 Bilder)
+Präsentation `coastal-cave` (8 Bilder)
 
 

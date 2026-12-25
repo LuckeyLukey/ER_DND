@@ -15,6 +15,6 @@ Folienanzahl in der ursprünglichen PowerPoint: 4
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `niederer-erdenbaum-aufzug` (4 Bilder)
+Präsentation `minor-erdtree-lift` (4 Bilder)
 
 

@@ -15,6 +15,6 @@ Folienanzahl in der ursprünglichen PowerPoint: 1
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `nebelwald-haendler` (1 Bilder)
+Präsentation `mistwood-merchant` (1 Bilder)
 
 

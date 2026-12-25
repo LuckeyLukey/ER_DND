@@ -15,6 +15,6 @@ Folienanzahl in der ursprünglichen PowerPoint: 5
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `bestien-tempel` (5 Bilder)
+Präsentation `bestial-sanctum` (5 Bilder)
 
 

@@ -15,6 +15,6 @@ Folienanzahl in der ursprünglichen PowerPoint: 2
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `huette-des-kriegermeisters` (2 Bilder)
+Präsentation `warmasters-shack` (2 Bilder)
 
 

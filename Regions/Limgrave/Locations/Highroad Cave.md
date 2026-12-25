@@ -15,6 +15,6 @@ Folienanzahl in der ursprünglichen PowerPoint: 11
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `hochstrassen-hoehle` (11 Bilder)
+Präsentation `highroad-cave` (11 Bilder)
 
 

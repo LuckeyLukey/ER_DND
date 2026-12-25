@@ -15,6 +15,6 @@ Folienanzahl in der ursprünglichen PowerPoint: 3
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `dritte-kirche-von-marika` (3 Bilder)
+Präsentation `third-church-of-marika` (3 Bilder)
 
 

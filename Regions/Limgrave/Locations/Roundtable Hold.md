@@ -15,6 +15,6 @@ Folienanzahl in der ursprünglichen PowerPoint: 9
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `tafelrunde` (9 Bilder)
+Präsentation `roundtable-hold` (9 Bilder)
 
 

@@ -15,6 +15,6 @@ Folienanzahl in der ursprünglichen PowerPoint: 9
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `wegpunkt-ruinen` (9 Bilder)
+Präsentation `gatefront-ruins` (9 Bilder)
 
 

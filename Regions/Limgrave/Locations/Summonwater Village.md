@@ -15,6 +15,6 @@ Folienanzahl in der ursprünglichen PowerPoint: 12
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `totenwasser-dorf` (12 Bilder)
+Präsentation `summonwater-village` (12 Bilder)
 
 

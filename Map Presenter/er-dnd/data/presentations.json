@@ -1,46 +1,46 @@
 [
   {
-    "id": "agheel-see",
+    "id": "agheel-lake",
     "title": "Agheel Lake",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/agheel-see/001.webp",
-      "assets/presentations/agheel-see/002.webp",
-      "assets/presentations/agheel-see/003.webp"
+      "assets/presentations/agheel-lake/001.webp",
+      "assets/presentations/agheel-lake/002.webp",
+      "assets/presentations/agheel-lake/003.webp"
     ],
     "source": "Regions/Limgrave/Locations/Agheel Lake.md"
   },
   {
-    "id": "bestien-tempel",
+    "id": "bestial-sanctum",
     "title": "Bestial Sanctum",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/bestien-tempel/001.webp",
-      "assets/presentations/bestien-tempel/002.webp",
-      "assets/presentations/bestien-tempel/003.webp",
-      "assets/presentations/bestien-tempel/004.webp",
-      "assets/presentations/bestien-tempel/005.webp"
+      "assets/presentations/bestial-sanctum/001.webp",
+      "assets/presentations/bestial-sanctum/002.webp",
+      "assets/presentations/bestial-sanctum/003.webp",
+      "assets/presentations/bestial-sanctum/004.webp",
+      "assets/presentations/bestial-sanctum/005.webp"
     ],
     "source": "Regions/Limgrave/Locations/Bestial Sanctum.md"
   },
   {
-    "id": "boc-der-schneider",
+    "id": "boc-the-seamster",
     "title": "Boc the Seamster",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/boc-der-schneider/001.webp",
-      "assets/presentations/boc-der-schneider/002.webp"
+      "assets/presentations/boc-the-seamster/001.webp",
+      "assets/presentations/boc-the-seamster/002.webp"
     ],
     "source": "Regions/Limgrave/Locations/Boc the Seamster.md"
   },
   {
-    "id": "dritte-kirche-von-marika",
+    "id": "third-church-of-marika",
     "title": "Third Church of Marika",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/dritte-kirche-von-marika/001.webp",
-      "assets/presentations/dritte-kirche-von-marika/002.webp",
-      "assets/presentations/dritte-kirche-von-marika/003.webp"
+      "assets/presentations/third-church-of-marika/001.webp",
+      "assets/presentations/third-church-of-marika/002.webp",
+      "assets/presentations/third-church-of-marika/003.webp"
     ],
     "source": "Regions/Limgrave/Locations/Third Church of Marika.md"
   },
@@ -61,55 +61,55 @@
     "source": "Regions/Limgrave/Locations/Fort Haight.md"
   },
   {
-    "id": "hainhoehle",
+    "id": "groveside-cave",
     "title": "Groveside Cave",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/hainhoehle/001.webp",
-      "assets/presentations/hainhoehle/002.webp",
-      "assets/presentations/hainhoehle/003.webp",
-      "assets/presentations/hainhoehle/004.webp",
-      "assets/presentations/hainhoehle/005.webp"
+      "assets/presentations/groveside-cave/001.webp",
+      "assets/presentations/groveside-cave/002.webp",
+      "assets/presentations/groveside-cave/003.webp",
+      "assets/presentations/groveside-cave/004.webp",
+      "assets/presentations/groveside-cave/005.webp"
     ],
     "source": "Regions/Limgrave/Locations/Groveside Cave.md"
   },
   {
-    "id": "hochstrassen-hoehle",
+    "id": "highroad-cave",
     "title": "Highroad Cave",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/hochstrassen-hoehle/001.webp",
-      "assets/presentations/hochstrassen-hoehle/002.webp",
-      "assets/presentations/hochstrassen-hoehle/003.webp",
-      "assets/presentations/hochstrassen-hoehle/004.webp",
-      "assets/presentations/hochstrassen-hoehle/005.webp",
-      "assets/presentations/hochstrassen-hoehle/006.webp",
-      "assets/presentations/hochstrassen-hoehle/007.webp",
-      "assets/presentations/hochstrassen-hoehle/008.webp",
-      "assets/presentations/hochstrassen-hoehle/009.webp",
-      "assets/presentations/hochstrassen-hoehle/010.webp",
-      "assets/presentations/hochstrassen-hoehle/011.webp"
+      "assets/presentations/highroad-cave/001.webp",
+      "assets/presentations/highroad-cave/002.webp",
+      "assets/presentations/highroad-cave/003.webp",
+      "assets/presentations/highroad-cave/004.webp",
+      "assets/presentations/highroad-cave/005.webp",
+      "assets/presentations/highroad-cave/006.webp",
+      "assets/presentations/highroad-cave/007.webp",
+      "assets/presentations/highroad-cave/008.webp",
+      "assets/presentations/highroad-cave/009.webp",
+      "assets/presentations/highroad-cave/010.webp",
+      "assets/presentations/highroad-cave/011.webp"
     ],
     "source": "Regions/Limgrave/Locations/Highroad Cave.md"
   },
   {
-    "id": "hoehle-der-gestrandeten-hintereingang",
+    "id": "stranded-graveyard-back-entrance",
     "title": "Stranded Graveyard Back Entrance",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/hoehle-der-gestrandeten-hintereingang/001.webp",
-      "assets/presentations/hoehle-der-gestrandeten-hintereingang/002.webp",
-      "assets/presentations/hoehle-der-gestrandeten-hintereingang/003.webp"
+      "assets/presentations/stranded-graveyard-back-entrance/001.webp",
+      "assets/presentations/stranded-graveyard-back-entrance/002.webp",
+      "assets/presentations/stranded-graveyard-back-entrance/003.webp"
     ],
     "source": "Regions/Limgrave/Locations/Stranded Graveyard Back Entrance.md"
   },
   {
-    "id": "huette-des-kriegermeisters",
+    "id": "warmasters-shack",
     "title": "Warmaster's Shack",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/huette-des-kriegermeisters/001.webp",
-      "assets/presentations/huette-des-kriegermeisters/002.webp"
+      "assets/presentations/warmasters-shack/001.webp",
+      "assets/presentations/warmasters-shack/002.webp"
     ],
     "source": "Regions/Limgrave/Locations/Warmaster's Shack.md"
   },
@@ -165,18 +165,18 @@
     ]
   },
   {
-    "id": "kuestenhoehle",
+    "id": "coastal-cave",
     "title": "Coastal Cave",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/kuestenhoehle/001.webp",
-      "assets/presentations/kuestenhoehle/002.webp",
-      "assets/presentations/kuestenhoehle/003.webp",
-      "assets/presentations/kuestenhoehle/004.webp",
-      "assets/presentations/kuestenhoehle/005.webp",
-      "assets/presentations/kuestenhoehle/006.webp",
-      "assets/presentations/kuestenhoehle/007.webp",
-      "assets/presentations/kuestenhoehle/008.webp"
+      "assets/presentations/coastal-cave/001.webp",
+      "assets/presentations/coastal-cave/002.webp",
+      "assets/presentations/coastal-cave/003.webp",
+      "assets/presentations/coastal-cave/004.webp",
+      "assets/presentations/coastal-cave/005.webp",
+      "assets/presentations/coastal-cave/006.webp",
+      "assets/presentations/coastal-cave/007.webp",
+      "assets/presentations/coastal-cave/008.webp"
     ],
     "source": "Regions/Limgrave/Locations/Coastal Cave.md"
   },
@@ -198,295 +198,295 @@
     "source": "Regions/Limgrave/Locations/Limgrave Start.md"
   },
   {
-    "id": "nebelwald-haendler",
+    "id": "mistwood-merchant",
     "title": "Mistwood Merchant",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/nebelwald-haendler/001.webp"
+      "assets/presentations/mistwood-merchant/001.webp"
     ],
     "source": "Regions/Limgrave/Locations/Mistwood Merchant.md"
   },
   {
-    "id": "nebelwald",
+    "id": "mistwood",
     "title": "Mistwood",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/nebelwald/001.webp",
-      "assets/presentations/nebelwald/002.webp",
-      "assets/presentations/nebelwald/003.webp",
-      "assets/presentations/nebelwald/004.webp",
-      "assets/presentations/nebelwald/005.webp",
-      "assets/presentations/nebelwald/006.webp",
-      "assets/presentations/nebelwald/007.webp",
-      "assets/presentations/nebelwald/008.webp",
-      "assets/presentations/nebelwald/009.webp"
+      "assets/presentations/mistwood/001.webp",
+      "assets/presentations/mistwood/002.webp",
+      "assets/presentations/mistwood/003.webp",
+      "assets/presentations/mistwood/004.webp",
+      "assets/presentations/mistwood/005.webp",
+      "assets/presentations/mistwood/006.webp",
+      "assets/presentations/mistwood/007.webp",
+      "assets/presentations/mistwood/008.webp",
+      "assets/presentations/mistwood/009.webp"
     ],
     "source": "Regions/Limgrave/Locations/Mistwood.md"
   },
   {
-    "id": "niederer-erdenbaum-aufzug",
+    "id": "minor-erdtree-lift",
     "title": "Minor Erdtree Lift",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/niederer-erdenbaum-aufzug/001.webp",
-      "assets/presentations/niederer-erdenbaum-aufzug/002.webp",
-      "assets/presentations/niederer-erdenbaum-aufzug/003.webp",
-      "assets/presentations/niederer-erdenbaum-aufzug/004.webp"
+      "assets/presentations/minor-erdtree-lift/001.webp",
+      "assets/presentations/minor-erdtree-lift/002.webp",
+      "assets/presentations/minor-erdtree-lift/003.webp",
+      "assets/presentations/minor-erdtree-lift/004.webp"
     ],
     "source": "Regions/Limgrave/Locations/Minor Erdtree Lift.md"
   },
   {
-    "id": "ruine-des-wegpunkts",
+    "id": "waypoint-ruins",
     "title": "Waypoint Ruins",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/ruine-des-wegpunkts/001.webp",
-      "assets/presentations/ruine-des-wegpunkts/002.webp",
-      "assets/presentations/ruine-des-wegpunkts/003.webp",
-      "assets/presentations/ruine-des-wegpunkts/004.webp",
-      "assets/presentations/ruine-des-wegpunkts/005.webp",
-      "assets/presentations/ruine-des-wegpunkts/006.webp",
-      "assets/presentations/ruine-des-wegpunkts/007.webp"
+      "assets/presentations/waypoint-ruins/001.webp",
+      "assets/presentations/waypoint-ruins/002.webp",
+      "assets/presentations/waypoint-ruins/003.webp",
+      "assets/presentations/waypoint-ruins/004.webp",
+      "assets/presentations/waypoint-ruins/005.webp",
+      "assets/presentations/waypoint-ruins/006.webp",
+      "assets/presentations/waypoint-ruins/007.webp"
     ],
     "source": "Regions/Limgrave/Locations/Waypoint Ruins.md"
   },
   {
-    "id": "siegelgefaengnis-des-bluthundes",
+    "id": "forlorn-hound-evergaol",
     "title": "Forlorn Hound Evergaol",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/siegelgefaengnis-des-bluthundes/001.webp",
-      "assets/presentations/siegelgefaengnis-des-bluthundes/002.webp",
-      "assets/presentations/siegelgefaengnis-des-bluthundes/003.webp"
+      "assets/presentations/forlorn-hound-evergaol/001.webp",
+      "assets/presentations/forlorn-hound-evergaol/002.webp",
+      "assets/presentations/forlorn-hound-evergaol/003.webp"
     ],
     "source": "Regions/Limgrave/Locations/Forlorn Hound Evergaol.md"
   },
   {
-    "id": "stormcastle-front",
+    "id": "stormveil-castle-front",
     "title": "Stormveil Castle Front",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/stormcastle-front/001.webp",
-      "assets/presentations/stormcastle-front/002.webp",
-      "assets/presentations/stormcastle-front/003.webp",
-      "assets/presentations/stormcastle-front/004.webp",
-      "assets/presentations/stormcastle-front/005.webp",
-      "assets/presentations/stormcastle-front/006.webp",
-      "assets/presentations/stormcastle-front/007.webp",
-      "assets/presentations/stormcastle-front/008.webp",
-      "assets/presentations/stormcastle-front/009.webp",
-      "assets/presentations/stormcastle-front/010.webp"
+      "assets/presentations/stormveil-castle-front/001.webp",
+      "assets/presentations/stormveil-castle-front/002.webp",
+      "assets/presentations/stormveil-castle-front/003.webp",
+      "assets/presentations/stormveil-castle-front/004.webp",
+      "assets/presentations/stormveil-castle-front/005.webp",
+      "assets/presentations/stormveil-castle-front/006.webp",
+      "assets/presentations/stormveil-castle-front/007.webp",
+      "assets/presentations/stormveil-castle-front/008.webp",
+      "assets/presentations/stormveil-castle-front/009.webp",
+      "assets/presentations/stormveil-castle-front/010.webp"
     ],
     "source": "Regions/Limgrave/Locations/Stormveil Castle Front.md"
   },
   {
-    "id": "stormcastle",
+    "id": "stormveil-castle",
     "title": "Stormveil Castle",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/stormcastle/001.webp",
-      "assets/presentations/stormcastle/002.webp",
-      "assets/presentations/stormcastle/003.webp"
+      "assets/presentations/stormveil-castle/001.webp",
+      "assets/presentations/stormveil-castle/002.webp",
+      "assets/presentations/stormveil-castle/003.webp"
     ],
     "source": "Regions/Limgrave/Locations/Stormveil Castle.md"
   },
   {
-    "id": "sturmfuss-katakomben",
+    "id": "stormfoot-catacombs",
     "title": "Stormfoot Catacombs",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/sturmfuss-katakomben/001.webp",
-      "assets/presentations/sturmfuss-katakomben/002.webp",
-      "assets/presentations/sturmfuss-katakomben/003.webp",
-      "assets/presentations/sturmfuss-katakomben/004.webp",
-      "assets/presentations/sturmfuss-katakomben/005.webp",
-      "assets/presentations/sturmfuss-katakomben/006.webp",
-      "assets/presentations/sturmfuss-katakomben/007.webp",
-      "assets/presentations/sturmfuss-katakomben/008.webp",
-      "assets/presentations/sturmfuss-katakomben/009.webp"
+      "assets/presentations/stormfoot-catacombs/001.webp",
+      "assets/presentations/stormfoot-catacombs/002.webp",
+      "assets/presentations/stormfoot-catacombs/003.webp",
+      "assets/presentations/stormfoot-catacombs/004.webp",
+      "assets/presentations/stormfoot-catacombs/005.webp",
+      "assets/presentations/stormfoot-catacombs/006.webp",
+      "assets/presentations/stormfoot-catacombs/007.webp",
+      "assets/presentations/stormfoot-catacombs/008.webp",
+      "assets/presentations/stormfoot-catacombs/009.webp"
     ],
     "source": "Regions/Limgrave/Locations/Stormfoot Catacombs.md"
   },
   {
-    "id": "sturmhuegel-siegelgefaengnis",
+    "id": "stormhill-evergaol",
     "title": "Stormhill Evergaol",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/sturmhuegel-siegelgefaengnis/001.webp",
-      "assets/presentations/sturmhuegel-siegelgefaengnis/002.webp"
+      "assets/presentations/stormhill-evergaol/001.webp",
+      "assets/presentations/stormhill-evergaol/002.webp"
     ],
     "source": "Regions/Limgrave/Locations/Stormhill Evergaol.md"
   },
   {
-    "id": "tafelrunde",
+    "id": "roundtable-hold",
     "title": "Roundtable Hold",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/tafelrunde/001.webp",
-      "assets/presentations/tafelrunde/002.webp",
-      "assets/presentations/tafelrunde/003.webp",
-      "assets/presentations/tafelrunde/004.webp",
-      "assets/presentations/tafelrunde/005.webp",
-      "assets/presentations/tafelrunde/006.webp",
-      "assets/presentations/tafelrunde/007.webp",
-      "assets/presentations/tafelrunde/008.webp",
-      "assets/presentations/tafelrunde/009.webp"
+      "assets/presentations/roundtable-hold/001.webp",
+      "assets/presentations/roundtable-hold/002.webp",
+      "assets/presentations/roundtable-hold/003.webp",
+      "assets/presentations/roundtable-hold/004.webp",
+      "assets/presentations/roundtable-hold/005.webp",
+      "assets/presentations/roundtable-hold/006.webp",
+      "assets/presentations/roundtable-hold/007.webp",
+      "assets/presentations/roundtable-hold/008.webp",
+      "assets/presentations/roundtable-hold/009.webp"
     ],
     "source": "Regions/Limgrave/Locations/Roundtable Hold.md"
   },
   {
-    "id": "todberuehrte-katakomben",
+    "id": "deathtouched-catacombs",
     "title": "Deathtouched Catacombs",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/todberuehrte-katakomben/001.webp",
-      "assets/presentations/todberuehrte-katakomben/002.webp",
-      "assets/presentations/todberuehrte-katakomben/003.webp",
-      "assets/presentations/todberuehrte-katakomben/004.webp",
-      "assets/presentations/todberuehrte-katakomben/005.webp",
-      "assets/presentations/todberuehrte-katakomben/006.webp",
-      "assets/presentations/todberuehrte-katakomben/007.webp",
-      "assets/presentations/todberuehrte-katakomben/008.webp",
-      "assets/presentations/todberuehrte-katakomben/009.webp",
-      "assets/presentations/todberuehrte-katakomben/010.webp",
-      "assets/presentations/todberuehrte-katakomben/011.webp"
+      "assets/presentations/deathtouched-catacombs/001.webp",
+      "assets/presentations/deathtouched-catacombs/002.webp",
+      "assets/presentations/deathtouched-catacombs/003.webp",
+      "assets/presentations/deathtouched-catacombs/004.webp",
+      "assets/presentations/deathtouched-catacombs/005.webp",
+      "assets/presentations/deathtouched-catacombs/006.webp",
+      "assets/presentations/deathtouched-catacombs/007.webp",
+      "assets/presentations/deathtouched-catacombs/008.webp",
+      "assets/presentations/deathtouched-catacombs/009.webp",
+      "assets/presentations/deathtouched-catacombs/010.webp",
+      "assets/presentations/deathtouched-catacombs/011.webp"
     ],
     "source": "Regions/Limgrave/Locations/Deathtouched Catacombs.md"
   },
   {
-    "id": "totenwasser-dorf",
+    "id": "summonwater-village",
     "title": "Summonwater Village",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/totenwasser-dorf/001.webp",
-      "assets/presentations/totenwasser-dorf/002.webp",
-      "assets/presentations/totenwasser-dorf/003.webp",
-      "assets/presentations/totenwasser-dorf/004.webp",
-      "assets/presentations/totenwasser-dorf/005.webp",
-      "assets/presentations/totenwasser-dorf/006.webp",
-      "assets/presentations/totenwasser-dorf/007.webp",
-      "assets/presentations/totenwasser-dorf/008.webp",
-      "assets/presentations/totenwasser-dorf/009.webp",
-      "assets/presentations/totenwasser-dorf/010.webp",
-      "assets/presentations/totenwasser-dorf/011.webp",
-      "assets/presentations/totenwasser-dorf/012.webp"
+      "assets/presentations/summonwater-village/001.webp",
+      "assets/presentations/summonwater-village/002.webp",
+      "assets/presentations/summonwater-village/003.webp",
+      "assets/presentations/summonwater-village/004.webp",
+      "assets/presentations/summonwater-village/005.webp",
+      "assets/presentations/summonwater-village/006.webp",
+      "assets/presentations/summonwater-village/007.webp",
+      "assets/presentations/summonwater-village/008.webp",
+      "assets/presentations/summonwater-village/009.webp",
+      "assets/presentations/summonwater-village/010.webp",
+      "assets/presentations/summonwater-village/011.webp",
+      "assets/presentations/summonwater-village/012.webp"
     ],
     "source": "Regions/Limgrave/Locations/Summonwater Village.md"
   },
   {
-    "id": "truebflusshoehle",
+    "id": "murkwater-cave",
     "title": "Murkwater Cave",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/truebflusshoehle/001.webp",
-      "assets/presentations/truebflusshoehle/002.webp",
-      "assets/presentations/truebflusshoehle/003.webp",
-      "assets/presentations/truebflusshoehle/004.webp",
-      "assets/presentations/truebflusshoehle/005.webp",
-      "assets/presentations/truebflusshoehle/006.webp",
-      "assets/presentations/truebflusshoehle/007.webp"
+      "assets/presentations/murkwater-cave/001.webp",
+      "assets/presentations/murkwater-cave/002.webp",
+      "assets/presentations/murkwater-cave/003.webp",
+      "assets/presentations/murkwater-cave/004.webp",
+      "assets/presentations/murkwater-cave/005.webp",
+      "assets/presentations/murkwater-cave/006.webp",
+      "assets/presentations/murkwater-cave/007.webp"
     ],
     "source": "Regions/Limgrave/Locations/Murkwater Cave.md"
   },
   {
-    "id": "truebflusskatakomben",
+    "id": "murkwater-catacombs",
     "title": "Murkwater Catacombs",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/truebflusskatakomben/001.webp",
-      "assets/presentations/truebflusskatakomben/002.webp",
-      "assets/presentations/truebflusskatakomben/003.webp",
-      "assets/presentations/truebflusskatakomben/004.webp",
-      "assets/presentations/truebflusskatakomben/005.webp",
-      "assets/presentations/truebflusskatakomben/006.webp"
+      "assets/presentations/murkwater-catacombs/001.webp",
+      "assets/presentations/murkwater-catacombs/002.webp",
+      "assets/presentations/murkwater-catacombs/003.webp",
+      "assets/presentations/murkwater-catacombs/004.webp",
+      "assets/presentations/murkwater-catacombs/005.webp",
+      "assets/presentations/murkwater-catacombs/006.webp"
     ],
     "source": "Regions/Limgrave/Locations/Murkwater Catacombs.md"
   },
   {
-    "id": "tunnel-von-limgrave",
+    "id": "limgrave-tunnels",
     "title": "Limgrave Tunnels",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/tunnel-von-limgrave/001.webp",
-      "assets/presentations/tunnel-von-limgrave/002.webp",
-      "assets/presentations/tunnel-von-limgrave/003.webp",
-      "assets/presentations/tunnel-von-limgrave/004.webp",
-      "assets/presentations/tunnel-von-limgrave/005.webp",
-      "assets/presentations/tunnel-von-limgrave/006.webp",
-      "assets/presentations/tunnel-von-limgrave/007.webp",
-      "assets/presentations/tunnel-von-limgrave/008.webp"
+      "assets/presentations/limgrave-tunnels/001.webp",
+      "assets/presentations/limgrave-tunnels/002.webp",
+      "assets/presentations/limgrave-tunnels/003.webp",
+      "assets/presentations/limgrave-tunnels/004.webp",
+      "assets/presentations/limgrave-tunnels/005.webp",
+      "assets/presentations/limgrave-tunnels/006.webp",
+      "assets/presentations/limgrave-tunnels/007.webp",
+      "assets/presentations/limgrave-tunnels/008.webp"
     ],
     "source": "Regions/Limgrave/Locations/Limgrave Tunnels.md"
   },
   {
-    "id": "verbrannte-ruinen",
+    "id": "dragon-burnt-ruins",
     "title": "Dragon-Burnt Ruins",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/verbrannte-ruinen/001.webp",
-      "assets/presentations/verbrannte-ruinen/002.webp",
-      "assets/presentations/verbrannte-ruinen/003.webp",
-      "assets/presentations/verbrannte-ruinen/004.webp",
-      "assets/presentations/verbrannte-ruinen/005.webp"
+      "assets/presentations/dragon-burnt-ruins/001.webp",
+      "assets/presentations/dragon-burnt-ruins/002.webp",
+      "assets/presentations/dragon-burnt-ruins/003.webp",
+      "assets/presentations/dragon-burnt-ruins/004.webp",
+      "assets/presentations/dragon-burnt-ruins/005.webp"
     ],
     "source": "Regions/Limgrave/Locations/Dragon-Burnt Ruins.md"
   },
   {
-    "id": "weg-richtung-dritte-kirche",
+    "id": "road-to-the-third-church-of-marika",
     "title": "Road to the Third Church of Marika",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/weg-richtung-dritte-kirche/001.webp",
-      "assets/presentations/weg-richtung-dritte-kirche/002.webp",
-      "assets/presentations/weg-richtung-dritte-kirche/003.webp",
-      "assets/presentations/weg-richtung-dritte-kirche/004.webp"
+      "assets/presentations/road-to-the-third-church-of-marika/001.webp",
+      "assets/presentations/road-to-the-third-church-of-marika/002.webp",
+      "assets/presentations/road-to-the-third-church-of-marika/003.webp",
+      "assets/presentations/road-to-the-third-church-of-marika/004.webp"
     ],
     "source": "Regions/Limgrave/Locations/Road to the Third Church of Marika.md"
   },
   {
-    "id": "wegpunkt-ruinen",
+    "id": "gatefront-ruins",
     "title": "Gatefront Ruins",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/wegpunkt-ruinen/001.webp",
-      "assets/presentations/wegpunkt-ruinen/002.webp",
-      "assets/presentations/wegpunkt-ruinen/003.webp",
-      "assets/presentations/wegpunkt-ruinen/004.webp",
-      "assets/presentations/wegpunkt-ruinen/005.webp",
-      "assets/presentations/wegpunkt-ruinen/006.webp",
-      "assets/presentations/wegpunkt-ruinen/007.webp",
-      "assets/presentations/wegpunkt-ruinen/008.webp",
-      "assets/presentations/wegpunkt-ruinen/009.webp"
+      "assets/presentations/gatefront-ruins/001.webp",
+      "assets/presentations/gatefront-ruins/002.webp",
+      "assets/presentations/gatefront-ruins/003.webp",
+      "assets/presentations/gatefront-ruins/004.webp",
+      "assets/presentations/gatefront-ruins/005.webp",
+      "assets/presentations/gatefront-ruins/006.webp",
+      "assets/presentations/gatefront-ruins/007.webp",
+      "assets/presentations/gatefront-ruins/008.webp",
+      "assets/presentations/gatefront-ruins/009.webp"
     ],
     "source": "Regions/Limgrave/Locations/Gatefront Ruins.md"
   },
   {
-    "id": "west-limgrave-kueste",
+    "id": "west-limgrave-coast",
     "title": "West Limgrave Coast",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/west-limgrave-kueste/001.webp",
-      "assets/presentations/west-limgrave-kueste/002.webp",
-      "assets/presentations/west-limgrave-kueste/003.webp",
-      "assets/presentations/west-limgrave-kueste/004.webp",
-      "assets/presentations/west-limgrave-kueste/005.webp",
-      "assets/presentations/west-limgrave-kueste/006.webp"
+      "assets/presentations/west-limgrave-coast/001.webp",
+      "assets/presentations/west-limgrave-coast/002.webp",
+      "assets/presentations/west-limgrave-coast/003.webp",
+      "assets/presentations/west-limgrave-coast/004.webp",
+      "assets/presentations/west-limgrave-coast/005.webp",
+      "assets/presentations/west-limgrave-coast/006.webp"
     ],
     "source": "Regions/Limgrave/Locations/West Limgrave Coast.md"
   },
   {
-    "id": "west-limgrave-weg-nach-osten",
+    "id": "west-limgrave-road-east",
     "title": "West Limgrave Road East",
     "region": "limgrave",
     "slides": [
-      "assets/presentations/west-limgrave-weg-nach-osten/001.webp",
-      "assets/presentations/west-limgrave-weg-nach-osten/002.webp",
-      "assets/presentations/west-limgrave-weg-nach-osten/003.webp",
-      "assets/presentations/west-limgrave-weg-nach-osten/004.webp",
-      "assets/presentations/west-limgrave-weg-nach-osten/005.webp",
-      "assets/presentations/west-limgrave-weg-nach-osten/006.webp",
-      "assets/presentations/west-limgrave-weg-nach-osten/007.webp",
-      "assets/presentations/west-limgrave-weg-nach-osten/008.webp"
+      "assets/presentations/west-limgrave-road-east/001.webp",
+      "assets/presentations/west-limgrave-road-east/002.webp",
+      "assets/presentations/west-limgrave-road-east/003.webp",
+      "assets/presentations/west-limgrave-road-east/004.webp",
+      "assets/presentations/west-limgrave-road-east/005.webp",
+      "assets/presentations/west-limgrave-road-east/006.webp",
+      "assets/presentations/west-limgrave-road-east/007.webp",
+      "assets/presentations/west-limgrave-road-east/008.webp"
     ],
     "source": "Regions/Limgrave/Locations/West Limgrave Road East.md"
   }

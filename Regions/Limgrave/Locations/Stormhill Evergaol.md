@@ -15,6 +15,6 @@ Folienanzahl in der ursprünglichen PowerPoint: 2
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `sturmhuegel-siegelgefaengnis` (2 Bilder)
+Präsentation `stormhill-evergaol` (2 Bilder)
 
 
