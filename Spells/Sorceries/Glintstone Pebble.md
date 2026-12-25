@@ -1,40 +1,40 @@
 # Glintstone Pebble
 
-Quelle: Beispiel-Sorcery fuer das Elden-Ring-DnD-Zaubersystem
+Source: Example sorcery for the Elden Ring DnD spell system
 
-## Kategorie
+## Category
 
-- Zaubertyp: Sorcery
-- Schule: Glintstone
-- Empfohlene Region: Limgrave
-- Verfuegbar ab: Charakterlevel 1
-- Aktionstyp: Action
+- Spell Type: Sorcery
+- School: Glintstone
+- Recommended Region: Limgrave
+- Available from: Character Level 1
+- Activation: Action
 
-## Grundwerte
+## Base Stats
 
-| Eigenschaft | Wert |
+| Property | Value |
 |---|---|
-| Reichweite | 60 ft |
-| Ziel | 1 Kreatur |
-| Angriff | Ranged Spell Attack |
-| Schaden | 1d10 Force Damage |
-| Komponenten | V, S, Fokus |
+| Range | 60 ft |
+| Target | 1 creature |
+| Attack | Ranged Spell Attack |
+| Damage | 1d10 Force Damage |
+| Components | V, S, Focus |
 
-## Effekt
+## Effect
 
-Du schleuderst ein kleines Glintstone-Projektil auf ein Ziel in Reichweite.
+You hurl a small glintstone projectile at a target within range.
 
-Bei einem Treffer erleidet das Ziel 1d10 Force Damage.
+On a hit, the target takes 1d10 Force Damage.
 
-## Skalierung
+## Scaling
 
-| Charakterlevel | Schaden |
+| Character Level | Damage |
 |---:|---:|
 | 1-4 | 1d10 |
 | 5-10 | 2d10 |
 | 11-16 | 3d10 |
 | 17-20 | 4d10 |
 
-## Hinweise fuer den DM
+## DM Notes
 
-Glintstone Pebble ist als zuverlaessiger Basis-Zauber fuer fruehe Zauberwirker gedacht. Er soll solide, aber nicht spektakulaer sein: gute Reichweite, einfacher Schaden, keine Zusatzkontrolle.
+Glintstone Pebble is meant as a reliable basic spell for early spellcasters. It should be solid but not spectacular: good range, simple damage, no additional control.

@@ -1,34 +1,34 @@
 # Charge Forth
 
-Quelle: Ash of War fuer [[Golem Halberd]]
+Source: Ash of War for [[Golem Halberd]]
 
-## Typ
+## Type
 
-- Kategorie: Ash of War
-- Aktionstyp: Action
-- Verwendbar mit: [[Golem Halberd]]
-- Uses: 2 pro Long Rest
+- Category: Ash of War
+- Activation: Action
+- Usable with: [[Golem Halberd]]
+- Uses: 2 per Long Rest
 
-## Effekt
+## Effect
 
-Du senkst die Golem Halberd und stuermst bis zu 20 ft in gerader Linie auf ein Ziel zu.
+You lower the Golem Halberd and charge up to 20 ft in a straight line toward a target.
 
-Diese Bewegung provoziert keine Opportunity Attacks von Kreaturen, an denen du waehrend dieser Bewegung vorbeilaeufst.
+This movement does not provoke Opportunity Attacks from creatures you pass along the way.
 
-Am Ende der Bewegung fuehrst du einen Melee Weapon Attack mit der Golem Halberd aus. Bei einem Treffer erleidet das Ziel normalen Waffenschaden plus 1d8 Bludgeoning Damage und muss einen Strength Saving Throw gegen DC 8 + dein Proficiency Bonus + deinen Strength Modifier bestehen.
+At the end of the movement, make a Melee Weapon Attack with the Golem Halberd. On a hit, the target takes the weapon's normal damage plus 1d8 Bludgeoning Damage and must succeed on a Strength Saving Throw against DC 8 + your Proficiency Bonus + your Strength Modifier.
 
-Bei einem Fehlschlag wird das Ziel 10 ft von dir weg geschoben und faellt prone.
+On a failed save, the target is pushed 10 ft away from you and falls prone.
 
-## Upgrade-Skalierung
+## Upgrade Scaling
 
-| Waffenbonus | Zusatzschaden |
+| Weapon Bonus | Extra Damage |
 |---|---:|
-| +0 oder +1 | 1d8 Bludgeoning |
+| +0 or +1 | 1d8 Bludgeoning |
 | +2 | 2d8 Bludgeoning |
 | +3 | 3d8 Bludgeoning |
 
-## Hinweise fuer den DM
+## DM Notes
 
-Charge Forth ist als kontrollierende Frontliner-Faehigkeit gedacht. Die geradlinige Bewegung sollte echte Positionierung erfordern und nicht frei um Ecken funktionieren.
+Charge Forth is meant as a controlling frontliner ability. The straight-line movement should require real positioning and should not work freely around corners.
 
-Wenn das Ziel nicht geschoben werden kann, kann es trotzdem den Zusatzschaden erleiden, faellt aber nicht prone.
+If the target cannot be pushed, it can still take the extra damage but does not fall prone.

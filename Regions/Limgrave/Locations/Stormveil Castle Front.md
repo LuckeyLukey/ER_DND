@@ -1,4 +1,4 @@
-# Stormcastle Front
+# Stormveil Castle Front
 
 ## Kurzbeschreibung
 
@@ -10,7 +10,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 10
 
 ## Loot
 
-## Runen
+## Runes
 
 ## Hinweise für den DM
 

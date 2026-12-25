@@ -1,4 +1,4 @@
-# Sturmhügel Siegelgefängnis
+# Stormhill Evergaol
 
 ## Kurzbeschreibung
 
@@ -10,7 +10,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 2
 
 ## Loot
 
-## Runen
+## Runes
 
 ## Hinweise für den DM
 

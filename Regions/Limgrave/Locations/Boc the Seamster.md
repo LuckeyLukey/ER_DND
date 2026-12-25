@@ -1,4 +1,4 @@
-# Hütte des Kriegermeisters
+# Boc the Seamster
 
 ## Kurzbeschreibung
 
@@ -10,11 +10,11 @@ Folienanzahl in der ursprünglichen PowerPoint: 2
 
 ## Loot
 
-## Runen
+## Runes
 
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `huette-des-kriegermeisters` (2 Bilder)
+Präsentation `boc-der-schneider` (2 Bilder)
 
 

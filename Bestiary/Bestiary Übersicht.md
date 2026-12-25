@@ -5,7 +5,7 @@
 
 ## Bosses
 - [[Bestiary/Bosses/Beastman of Farum Azula|Beastman of Farum Azula]]
-- [[Bestiary/Bosses/Bloodhound Knight Darriwill|Bloodhound Knight Darriwill]]
+- [[Bestiary/Bosses/Bloodhound Knight Darriwil|Bloodhound Knight Darriwil]]
 - [[Bestiary/Bosses/Burial Watchdog|Burial Watchdog]]
 - [[Bestiary/Bosses/Crucible Knight|Crucible Knight]]
 - [[Bestiary/Bosses/Flying Dragon Agheel|Flying Dragon Agheel]]

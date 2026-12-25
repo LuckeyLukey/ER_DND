@@ -1,4 +1,4 @@
-# Stormcastle
+# Minor Erdtree Lift
 
 ## Kurzbeschreibung
 
@@ -10,11 +10,11 @@ Folienanzahl in der ursprünglichen PowerPoint: 4
 
 ## Loot
 
-## Runen
+## Runes
 
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `stormcastle` (3 Bilder)
+Präsentation `niederer-erdenbaum-aufzug` (4 Bilder)
 
 

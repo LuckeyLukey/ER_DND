@@ -4,7 +4,7 @@ Quelle: Elden-Ring-DnD-Zaubersystem
 
 ## Übersicht
 
-**Frenzy** ist ein einzigartiger Status-Effekt, der den Wahnsinn aus Elden Ring in das D&D-Kampagnensystem überträgt.
+**Frenzy** ist ein einzigartiger Status-Effekt, der Madness aus Elden Ring in das D&D-Kampagnensystem überträgt.
 
 Anders als normale Conditions verursacht Frenzy zunächst keinen direkten Schaden. Stattdessen sammeln Kreaturen **Frenzy Stacks** an. Wird die individuelle Frenzy-Grenze überschritten, erleidet die Kreatur einen plötzlichen Zusammenbruch ihres Geistes.
 
@@ -99,5 +99,5 @@ Nachdem er seinen fünften Frenzy Stack erhält:
 
 - Die HP-Tabelle dient als Standardrichtlinie.
 - Besonders wahnsinnige Kreaturen können eine niedrigere Grenze besitzen.
-- Legendäre Gegner oder Storybosse können eine höhere Grenze erhalten, wenn dies dem Encounter dient.
+- Legendary Gegner oder Storybosse können eine höhere Grenze erhalten, wenn dies dem Encounter dient.
 - Frenzy sollte ein besonderes Ereignis bleiben und nicht mehrfach pro Bosskampf ausgelöst werden.

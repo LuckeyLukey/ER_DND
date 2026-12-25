@@ -1,4 +1,4 @@
-# West Limgrave Weg nach Osten
+# Coastal Cave
 
 ## Kurzbeschreibung
 
@@ -10,11 +10,11 @@ Folienanzahl in der ursprünglichen PowerPoint: 8
 
 ## Loot
 
-## Runen
+## Runes
 
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `west-limgrave-weg-nach-osten` (8 Bilder)
+Präsentation `kuestenhoehle` (8 Bilder)
 
 

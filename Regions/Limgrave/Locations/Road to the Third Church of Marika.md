@@ -1,4 +1,4 @@
-# Weg Richtung Dritte Kirche
+# Road to the Third Church of Marika
 
 ## Kurzbeschreibung
 
@@ -10,7 +10,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 4
 
 ## Loot
 
-## Runen
+## Runes
 
 ## Hinweise für den DM
 

@@ -1,49 +1,49 @@
 # Erdsteel Dagger
 
-Quelle: Elden-Ring-DnD-Waffensystem
+Source: Elden Ring DnD weapon system
 
-## Kategorie
+## Category
 
-- Waffentyp: Dolch
-- Seltenheit: Normal
-- Upgrade-Pfad: Schmiedesteine
-- Empfohlene Region: Limgrave
-- Fundort: Offen
-- Verknuepfte Ash of War: Quickstep
+- Weapon Type: Dagger
+- Rarity: Normal
+- Upgrade Path: Smithing Stones
+- Recommended Region: Limgrave
+- Location: Open
+- Linked Ash of War: Quickstep
 
-## Grundwerte
+## Base Stats
 
-| Eigenschaft | Wert |
+| Property | Value |
 |---|---|
-| Schaden | 1d4 Piercing |
-| Eigenschaften | Finesse, Light, Thrown 20/60 |
-| Gewicht | Leicht |
-| Reichweite | 5 ft |
-| Voraussetzungen | Dexterity 11 oder Faith 11 |
+| Damage | 1d4 Piercing |
+| Properties | Finesse, Light, Thrown 20/60 |
+| Weight | Light |
+| Range | 5 ft |
+| Requirements | Dexterity 11 or Faith 11 |
 
-## Effekt
+## Effect
 
-Der Erdsteel Dagger kann fuer Angriffs- und Schadenswuerfe entweder Dexterity oder Faith verwenden.
+The Erdsteel Dagger can use either Dexterity or Faith for attack and damage rolls.
 
-Wenn du mit dem Erdsteel Dagger ein Ziel triffst, kannst du einmal pro Zug zusaetzlich Radiant Damage in Hoehe deines Proficiency Bonus verursachen.
+When you hit a target with the Erdsteel Dagger, you can deal additional Radiant Damage equal to your Proficiency Bonus once per turn.
 
 ## Ash of War
 
-Quickstep: Als Bonus Action kannst du dich 10 ft bewegen, ohne Opportunity Attacks durch Kreaturen auszuloesen, die du sehen kannst.
+Quickstep: As a Bonus Action, you can move 10 ft without provoking Opportunity Attacks from creatures you can see.
 
-Du kannst Quickstep eine Anzahl von Malen pro Long Rest einsetzen, die deinem Proficiency Bonus entspricht.
+You can use Quickstep a number of times per Long Rest equal to your Proficiency Bonus.
 
 ## Upgrades
 
-| Upgrade | Bonus | Zusatz |
+| Upgrade | Bonus | Extra |
 |---|---:|---|
-| +0 | +0 | Standardversion |
-| +1 | +1 auf Angriff und Schaden | Radiant Damage bleibt unveraendert |
-| +2 | +2 auf Angriff und Schaden | Quickstep bewegt dich 15 ft |
-| +3 | +3 auf Angriff und Schaden | Radiant Damage wird Proficiency Bonus + 1d4 |
+| +0 | +0 | Standard version |
+| +1 | +1 to attack and damage | Radiant Damage remains unchanged |
+| +2 | +2 to attack and damage | Quickstep moves you 15 ft |
+| +3 | +3 to attack and damage | Radiant Damage becomes Proficiency Bonus + 1d4 |
 
-## Hinweise fuer den DM
+## DM Notes
 
-Der Erdsteel Dagger ist als Faith-Dexterity-Seitenwaffe gedacht. Der Schaden bleibt niedrig, dafuer gibt die Waffe Faith-Charakteren eine verlaessliche Nahkampfoption und ein defensives Bewegungswerkzeug.
+The Erdsteel Dagger is meant as a Faith/Dexterity sidearm. Its damage stays low, but in return it gives Faith characters a reliable melee option and a defensive mobility tool.
 
-Durch Light und Finesse eignet sich die Waffe gut fuer Zweitwaffen-Builds. Wenn ein Charakter Quickstep sehr defensiv nutzt, begrenze die Positionierung ueber Enge, schwieriges Terrain oder Gegner mit Reichweite.
+Thanks to Light and Finesse, the weapon works well for dual-wielding builds. If a character uses Quickstep very defensively, limit their positioning with tight spaces, difficult terrain or enemies with reach.

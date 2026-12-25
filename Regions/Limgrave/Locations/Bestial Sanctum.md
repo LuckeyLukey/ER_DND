@@ -1,4 +1,4 @@
-# Verbrannte Ruinen
+# Bestial Sanctum
 
 ## Kurzbeschreibung
 
@@ -10,11 +10,11 @@ Folienanzahl in der ursprünglichen PowerPoint: 5
 
 ## Loot
 
-## Runen
+## Runes
 
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `verbrannte-ruinen` (5 Bilder)
+Präsentation `bestien-tempel` (5 Bilder)
 
 

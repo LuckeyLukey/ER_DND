@@ -27,7 +27,7 @@ CHA 14 (+2)
 
 ### Actions
 
-**Multiattack.** Der Sentinel macht zwei Angriffe mit seiner Hellebarde.
+**Multiattack.** Der Sentinel macht zwei Angriffe mit seiner Golden Halberd.
 
 **Golden Halberd.** *Melee Weapon Attack:* +6 to hit, reach 10 ft., one target.  
 Hit: 1d10 + 4 slashing + 1d6 radiant damage.

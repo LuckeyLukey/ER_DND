@@ -1,49 +1,49 @@
 # Reduvia
 
-Quelle: Elden-Ring-DnD-Waffensystem
+Source: Elden Ring DnD weapon system
 
-## Kategorie
+## Category
 
-- Waffentyp: Dolch
-- Seltenheit: Besonders
-- Upgrade-Pfad: Schmiedesteine
-- Empfohlene Region: Limgrave
-- Fundort: Offen
-- Verknuepfte Ash of War: [[Reduvia Blood Blade]]
+- Weapon Type: Dagger
+- Rarity: Rare
+- Upgrade Path: Smithing Stones
+- Recommended Region: Limgrave
+- Location: Open
+- Linked Ash of War: [[Reduvia Blood Blade]]
 
-## Grundwerte
+## Base Stats
 
-| Eigenschaft | Wert |
+| Property | Value |
 |---|---|
-| Schaden | 1d4 Piercing |
-| Eigenschaften | Finesse, Light, Thrown 20/60 |
-| Gewicht | Leicht |
-| Reichweite | 5 ft |
-| Voraussetzungen | Dexterity 13 |
+| Damage | 1d4 Piercing |
+| Properties | Finesse, Light, Thrown 20/60 |
+| Weight | Light |
+| Range | 5 ft |
+| Requirements | Dexterity 13 |
 
-## Effekt
+## Effect
 
-Wenn du mit Reduvia triffst, erhält das Ziel einmal pro Zug zusätzlich **1 Bloodmark**.
+When you hit with Reduvia, the target gains an additional **1 Bloodmark** once per turn.
 
-Bloodmarks folgen den Regeln von [[Campaign/Status Effekte/Blood Loss|Blood Loss]].
+Bloodmarks follow the rules for [[Campaign/Status Effekte/Blood Loss|Blood Loss]].
 
-Konstrukte, Untote und Kreaturen ohne Blut sind in der Regel immun gegen Blood Loss, sofern der DM nichts anderes entscheidet.
+Constructs, undead and creatures without blood are generally immune to Blood Loss unless the DM decides otherwise.
 
 ## Ash of War
 
-Siehe [[Reduvia Blood Blade]].
+See [[Reduvia Blood Blade]].
 
 ## Upgrades
 
-| Upgrade | Bonus | Zusatz |
+| Upgrade | Bonus | Extra |
 |---|---:|---|
-| +0 | +0 | Standardversion |
-| +1 | +1 auf Angriff und Schaden | Bloodmark-Aufbau bleibt unveraendert |
-| +2 | +2 auf Angriff und Schaden | Einmal pro Long Rest erzeugt ein Treffer mit Reduvia 2 Bloodmarks statt 1 |
-| +3 | +3 auf Angriff und Schaden | Der +2-Zusatzeffekt kann zweimal pro Long Rest genutzt werden |
+| +0 | +0 | Standard version |
+| +1 | +1 to attack and damage | Bloodmark buildup remains unchanged |
+| +2 | +2 to attack and damage | Once per Long Rest, a hit with Reduvia creates 2 Bloodmarks instead of 1 |
+| +3 | +3 to attack and damage | The extra +2 effect can be used twice per Long Rest |
 
-## Hinweise fuer den DM
+## DM Notes
 
-Reduvia ist als fruehe besondere Dexterity-Waffe gedacht. Sie ist staerker als ein normaler Dolch, weil sie [[Campaign/Status Effekte/Blood Loss|Blood Loss]] zuverlaessig aufbaut und ueber ihre Ash of War auch auf Distanz Druck erzeugt.
+Reduvia is meant as an early special Dexterity weapon. It is stronger than a normal dagger because it reliably builds up [[Campaign/Status Effekte/Blood Loss|Blood Loss]] and also creates pressure at range through its Ash of War.
 
-Gegen Blood-Loss-immune Gegner bleibt Reduvia ein leichter Dolch mit guter Aktionsoekonomie, verliert aber ihren groessten Schadenshebel.
+Against enemies immune to Blood Loss, Reduvia remains a light dagger with good action economy, but loses its biggest source of damage.

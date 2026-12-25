@@ -6,7 +6,7 @@
 - [[Margit, the Fell Omen]]
 - [[Lesser Alabaster Lord]]
 - [[Lesser Pumpkin Head]]
-- [[Bloodhound Knight Darriwill]]
+- [[Bloodhound Knight Darriwil]]
 - [[Crucible Knight]]
 - [[Flying Dragon Agheel]]
 - [[Grave Warden Duelist]]

@@ -1,48 +1,48 @@
 # Klänge des Wahns
 
-Quelle: Elden-Ring-DnD-Zaubersystem
+Source: Elden Ring DnD spell system
 
-## Kategorie
+## Category
 
-- Zaubertyp: Sorcery
-- Grad: 1st Level
-- Schule: Evocation
-- Empfohlene Region: Limgrave
-- Aktionstyp: Action
+- Spell Type: Sorcery
+- Level: 1st Level
+- School: Evocation
+- Recommended Region: Limgrave
+- Activation: Action
 - D&D Beyond JSON: [[Klänge des Wahns.json]]
 
-## Grundwerte
+## Base Stats
 
-| Eigenschaft | Wert |
+| Property | Value |
 |---|---|
-| Reichweite | 120 ft |
-| Ziel | 1 Kreatur oder Objekt |
-| Angriff | Ranged Spell Attack |
-| Schaden | 2d10 Psychic Damage |
-| Komponenten | V, S |
-| Dauer | Instantaneous |
+| Range | 120 ft |
+| Target | 1 creature or object |
+| Attack | Ranged Spell Attack |
+| Damage | 2d10 Psychic Damage |
+| Components | V, S |
+| Duration | Instantaneous |
 
-## Effekt
+## Effect
 
-Du schleuderst ein kreischendes Projektil aus verzerrtem Klang auf ein Ziel in Reichweite.
+You hurl a shrieking projectile of distorted sound at a target within range.
 
-Fuehre einen Ranged Spell Attack gegen das Ziel aus. Bei einem Treffer erleidet das Ziel 2d10 Psychic Damage.
+Make a Ranged Spell Attack against the target. On a hit, the target takes 2d10 Psychic Damage.
 
 ## Frenzy
 
-Siehe [[Campaign/Status Effekte/Frenzy|Frenzy]].
+See [[Campaign/Status Effekte/Frenzy|Frenzy]].
 
-Wenn du diesen Zauber wirkst, erhaeltst du 1 Frenzy Stack.
+When you cast this spell, you gain 1 Frenzy Stack.
 
-Bei einem Treffer erhaelt das Ziel ebenfalls 1 Frenzy Stack.
+On a hit, the target also gains 1 Frenzy Stack.
 
-Wenn eine Kreatur ihre individuelle Frenzy-Grenze erreicht oder ueberschreitet, loest Frenzy sofort nach den zentralen Frenzy-Regeln aus.
+If a creature reaches or exceeds its individual Frenzy threshold, Frenzy triggers immediately according to the central Frenzy rules.
 
-## Skalierung
+## Scaling
 
-Wenn du diesen Zauber mit einem Spell Slot des 2. Grades oder hoeher wirkst, steigt der Schaden fuer jeden Slot-Grad ueber dem 1. Grad um 1d10.
+When you cast this spell using a Spell Slot of 2nd level or higher, the damage increases by 1d10 for each slot level above 1st.
 
-| Slot-Grad | Schaden |
+| Slot Level | Damage |
 |---:|---:|
 | 1 | 2d10 |
 | 2 | 3d10 |
@@ -50,8 +50,8 @@ Wenn du diesen Zauber mit einem Spell Slot des 2. Grades oder hoeher wirkst, ste
 | 4 | 5d10 |
 | 5 | 6d10 |
 
-## Hinweise fuer den DM
+## DM Notes
 
-Klänge des Wahns ist als riskanter Projektilzauber gedacht. Der Schaden orientiert sich an einem einfachen Angriffszauber, aber die Frenzy-Mechanik macht wiederholten Einsatz gefaehrlich.
+Klänge des Wahns is meant as a risky projectile spell. Its damage is based on a simple attack spell, but the Frenzy mechanic makes repeated use dangerous.
 
-Bei Gegnern sollte die Frenzy-Grenze vor der Szene festgelegt werden. Niedrige Grenzen machen den Zauber zu einem starken Burst-Werkzeug, hohe Grenzen machen ihn eher zu einer langfristigen Bedrohung.
+For enemies, the Frenzy threshold should be set before the scene. Low thresholds make the spell a strong burst tool, high thresholds make it more of a long-term threat.

@@ -1,47 +1,47 @@
 # Uchigatana
 
-Quelle: Beispielwaffe fuer das Elden-Ring-DnD-Waffensystem
+Source: Example weapon for the Elden Ring DnD weapon system
 
-## Kategorie
+## Category
 
-- Waffentyp: Katana
-- Seltenheit: Normal
-- Upgrade-Pfad: Schmiedesteine
-- Empfohlene Region: Limgrave
-- Fundort: [[Todberührte Katakomben]]
-- Verknuepfte Ash of War: [[Unsheathe]]
+- Weapon Type: Katana
+- Rarity: Normal
+- Upgrade Path: Smithing Stones
+- Recommended Region: Limgrave
+- Location: [[Deathtouched Catacombs]]
+- Linked Ash of War: [[Unsheathe]]
 
-## Grundwerte
+## Base Stats
 
-| Eigenschaft | Wert |
+| Property | Value |
 |---|---|
-| Schaden | 1d8 Slashing |
-| Eigenschaften | Finesse, Versatile 1d10 |
-| Gewicht | Mittel |
-| Reichweite | 5 ft |
-| Voraussetzungen | Dexterity 13 |
+| Damage | 1d8 Slashing |
+| Properties | Finesse, Versatile 1d10 |
+| Weight | Medium |
+| Range | 5 ft |
+| Requirements | Dexterity 13 |
 
-## Effekt
+## Effect
 
-Wenn du mit dem Uchigatana triffst, kannst du einmal pro Zug zusaetzlich einen Blutungsmarker auf das Ziel legen.
+When you hit with the Uchigatana, you can place one additional Bloodmark on the target once per turn.
 
-Wenn ein Ziel 3 Blutungsmarker hat, verliert es am Ende deines Zuges zusaetzlich 2d6 Necrotic Damage. Danach werden alle Blutungsmarker auf diesem Ziel entfernt.
+If a target has 3 Bloodmarks, it takes an additional 2d6 Necrotic Damage at the end of your turn. All Bloodmarks on that target are then removed.
 
-Konstrukte, Untote und Kreaturen ohne Blut sind gegen diesen Effekt immun, sofern der DM nichts anderes entscheidet.
+Constructs, undead and creatures without blood are immune to this effect unless the DM decides otherwise.
 
 ## Ash of War
 
-Siehe [[Unsheathe]].
+See [[Unsheathe]].
 
 ## Upgrades
 
-| Upgrade | Bonus | Zusatz |
+| Upgrade | Bonus | Extra |
 |---|---:|---|
-| +0 | +0 | Standardversion |
-| +1 | +1 auf Angriff und Schaden | Blutung bleibt unveraendert |
-| +2 | +2 auf Angriff und Schaden | Blutungsschaden wird 3d6 |
-| +3 | +3 auf Angriff und Schaden | Blutungsschaden wird 4d6 |
+| +0 | +0 | Standard version |
+| +1 | +1 to attack and damage | Blood Loss remains unchanged |
+| +2 | +2 to attack and damage | Blood Loss damage becomes 3d6 |
+| +3 | +3 to attack and damage | Blood Loss damage becomes 4d6 |
 
-## Hinweise fuer den DM
+## DM Notes
 
-Das Uchigatana ist als fruehe, starke Dexterity-Waffe gedacht. Der Blutungseffekt soll spuerbar sein, aber erst nach mehreren Treffern ausloesen. Gegen einzelne Bosse ist die Waffe stark, gegen blutungsimmune Gegner deutlich schwaecher.
+The Uchigatana is meant as an early, strong Dexterity weapon. The Blood Loss effect should be noticeable, but only trigger after several hits. The weapon is strong against single bosses and clearly weaker against enemies immune to Blood Loss.

@@ -1,6 +1,6 @@
 # Loot Table
 
-| Gegner                      | Runen |
+| Gegner                      | Runes |
 | --------------------------- | ----: |
 | Wolf                        |    50 |
 | Imp                         |    75 |
@@ -24,7 +24,7 @@
 | Tibia Mariner               |   700 |
 | Burial Watchdog             |   750 |
 | Stonedigger Troll           |   850 |
-| Bloodhound Knight Darriwill | 1.200 |
+| Bloodhound Knight Darriwil  | 1.200 |
 | Tree Sentinel               | 1.500 |
 | Knight's Cavalry            | 1.800 |
 | Crucible Knight             | 2.000 |

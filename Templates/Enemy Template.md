@@ -105,7 +105,7 @@ Beschreibung der Transformation.
 
 ## Loot
 
-**Runen:** X
+**Runes:** X
 
 ### Garantierte Drops
 

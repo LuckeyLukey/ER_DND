@@ -1,10 +1,10 @@
-# Bernahl, Meister der Kriegskünste
+# Knight Bernahl
 
 > **Kompendium:** [Knight Bernahl](obsidian://open?path=C%3A%5CObsidian%5CER_Compendium%5Cvault%5C02%20Characters%5CKnight%20Bernahl.md) – Questablauf, Dialoge, Lore
 
 ## Am Tisch
 - **Rolle:** Ausbilder und Experte für Ashes of War (Homebrew-Rolle)
-- **Wo:** [[Regions/Limgrave/Locations/Hütte des Kriegermeisters|Hütte des Kriegermeisters]]
+- **Wo:** [[Regions/Limgrave/Locations/Warmaster's Shack|Warmaster's Shack]]
 - **Angebot:** Ash-of-War-Analyse und Kampfkunst-Training. Er tauscht keine Ashes of War: Jede Waffe bleibt an ihre Ash gebunden, er verbessert nur die Technik des Trägers.
 - **Spielweise:** Ruhig, knapp, prüfend. Mustert zuerst Haltung und Waffe, kritisiert direkt, lobt selten, aber ehrlich. Interessiert sich für Können, nicht für Titel. Martialische Klassen behandelt er strenger, Zauberwirker trainiert er, wenn sie die Waffe ernst nehmen, Barden gewinnen ihn über Rhythmus und Timing.
 
@@ -12,10 +12,10 @@
 
 | Dienstleistung | Preis |
 |---|---:|
-| Ash-of-War-Analyse | 100 Runen (entfällt, wenn ihn die Waffe reizt) |
-| Erstes Kampfkunst-Training | 300 Runen (als Questbelohnung gratis möglich) |
-| Bestehende Verbesserung ändern | 150 Runen |
-| Training für eine weitere Waffe | 400 Runen |
+| Ash-of-War-Analyse | 100 Runes (entfällt, wenn ihn die Waffe reizt) |
+| Erstes Kampfkunst-Training | 300 Runes (als Questbelohnung gratis möglich) |
+| Bestehende Verbesserung ändern | 150 Runes |
+| Training für eine weitere Waffe | 400 Runes |
 
 **Analyse** erklärt: Activation, Uses, Reset, Reichweite und Ziele, nötige Haltung (Zweihand, Schild, Bewegung), Attack Roll oder Save, Kombinationen, Einordnung offensiv/defensiv/unterstützend.
 

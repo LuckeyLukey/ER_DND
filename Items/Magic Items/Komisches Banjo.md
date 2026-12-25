@@ -1,33 +1,33 @@
 # Komisches Banjo
 
-Quelle: Elden-Ring-DnD-Itemsystem
+Source: Elden Ring DnD item system
 
-## Kategorie
+## Category
 
-- Gegenstandstyp: Wondrous Item
-- Seltenheit: Uncommon
-- Attunement: Ja
+- Item Type: Wondrous Item
+- Rarity: Uncommon
+- Attunement: Yes
 - D&D Beyond JSON: [[Komisches Banjo.json]]
-- Verknüpfter Zauber: [[Klänge des Wahns]]
+- Linked Spell: [[Klänge des Wahns]]
 
-## Beschreibung
+## Description
 
-Ein abgenutztes Banjo mit verzogenen Saiten, dessen Klang unangenehm lange im Kopf nachhallt. Die Melodie klingt nicht laut, sondern falsch.
+A worn banjo with warped strings whose sound lingers in the mind for an unpleasantly long time. The melody does not sound loud, but wrong.
 
-## Effekt
+## Effect
 
-Während du auf das Komische Banjo eingestimmt bist, kannst du damit [[Klänge des Wahns]] wirken.
+While attuned to the Komisches Banjo, you can use it to cast [[Klänge des Wahns]].
 
-Um den Zauber zu wirken, musst du einen Spell Slot des 1. Grades oder hoeher verbrauchen. Die Anzahl der Nutzungen ist dadurch an deine verfuegbaren Spell Slots gebunden.
+To cast the spell, you must expend a Spell Slot of 1st level or higher. The number of uses is therefore tied to your available Spell Slots.
 
-Der Zauber nutzt deinen Spell Attack Bonus und deine Spellcasting Ability. Wenn du keine Spell Slots hast, kannst du diese Eigenschaft nicht nutzen, sofern der DM nichts anderes erlaubt.
+The spell uses your Spell Attack Bonus and your Spellcasting Ability. If you have no Spell Slots, you cannot use this property unless the DM allows otherwise.
 
 ## Frenzy
 
-Das Wirken von [[Klänge des Wahns]] über das Komische Banjo folgt vollständig den Regeln von [[Campaign/Status Effekte/Frenzy|Frenzy]].
+Casting [[Klänge des Wahns]] through the Komisches Banjo fully follows the rules for [[Campaign/Status Effekte/Frenzy|Frenzy]].
 
-## Hinweise für den DM
+## DM Notes
 
-Das Komische Banjo hat absichtlich nur eine Funktion. Es ist als früher, riskanter Utility-Damage-Gegenstand gedacht, der auch Nicht-Zauberwirkern Zugang zu Frenzy geben kann.
+The Komisches Banjo deliberately has only one function. It is meant as an early, risky utility damage item that can also give non-spellcasters access to Frenzy.
 
-Da die Nutzung an Spell Slots gebunden ist, skaliert das Item mit dem Caster statt mit eigenen Charges. Für Nicht-Caster ist es ohne zusätzliche DM-Regel nicht nutzbar.
+Because its use is tied to Spell Slots, the item scales with the caster instead of having its own Charges. Non-casters cannot use it without an additional DM ruling.

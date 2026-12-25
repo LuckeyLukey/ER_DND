@@ -12,7 +12,7 @@
 [Simple Weapon / Martial Weapon]
 
 **Rarity:**  
-[Normal / Selten / Legendär (Bosswaffe)]
+[Normal / Rare / Legendary (Bosswaffe)]
 
 **Attunement:**  
 [Ja / Nein]
@@ -21,7 +21,7 @@
 [Falls erforderlich]
 
 **Value:**  
-[X Runen]
+[X Runes]
 
 **Weight:**  
 [X lb.]
@@ -178,7 +178,7 @@ _Verbesserungen_
 **Boss Drop:**  
 [Ja / Nein]
 
-**Runenkosten beim Händler:**  
+**Runes-Preis beim Händler:**  
 [X]
 
 ---

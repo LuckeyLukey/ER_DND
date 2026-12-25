@@ -1,4 +1,4 @@
-# Agheel See
+# Third Church of Marika
 
 ## Kurzbeschreibung
 
@@ -10,11 +10,11 @@ Folienanzahl in der ursprünglichen PowerPoint: 3
 
 ## Loot
 
-## Runen
+## Runes
 
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `agheel-see` (3 Bilder)
+Präsentation `dritte-kirche-von-marika` (3 Bilder)
 
 
