@@ -7,6 +7,7 @@ Source: Ash of War for [[Reduvia]]
 - Category: Ash of War
 - Activation: Action
 - Usable with: [[Reduvia]]
+- Location: Dropped by [[Bestiary/NPC Enemies/Bloody Finger Nerijus|Bloody Finger Nerijus]] near [[Regions/Limgrave/Locations/Murkwater Cave|Murkwater Cave]]
 - Uses: Proficiency Bonus per Long Rest
 
 ## Effect

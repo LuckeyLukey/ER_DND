@@ -8,7 +8,7 @@ Source: Elden Ring DnD weapon system
 - Rarity: Rare
 - Upgrade Path: Smithing Stones
 - Recommended Region: Limgrave
-- Location: Open
+- Location: Dropped by [[Bestiary/NPC Enemies/Bloody Finger Nerijus|Bloody Finger Nerijus]] near [[Regions/Limgrave/Locations/Murkwater Cave|Murkwater Cave]]
 - Linked Ash of War: [[Reduvia Blood Blade]]
 
 ## Base Stats

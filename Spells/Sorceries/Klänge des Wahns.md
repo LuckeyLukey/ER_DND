@@ -8,6 +8,7 @@ Source: Elden Ring DnD spell system
 - Level: 1st Level
 - School: Evocation
 - Recommended Region: Limgrave
+- Location: On the [[Komisches Banjo]], sold by the merchant next to [[Regions/Limgrave/Locations/Summonwater Village|Summonwater Village]]
 - Activation: Action
 - D&D Beyond JSON: [[Klänge des Wahns.json]]
 

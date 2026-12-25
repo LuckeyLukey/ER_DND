@@ -10,6 +10,8 @@ Folienanzahl in der ursprünglichen PowerPoint: 11
 
 ## Loot
 
+- [[Golem Halberd]] mit [[Charge Forth]] (Drop vom [[Bestiary/Creatures/Stone Golem|Golem]] am Ende der Höhle)
+
 ## Runes
 
 ## Hinweise für den DM

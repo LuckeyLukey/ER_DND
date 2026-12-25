@@ -10,6 +10,8 @@ Folienanzahl in der ursprünglichen PowerPoint: 7
 
 ## Loot
 
+- [[Reduvia]] mit [[Reduvia Blood Blade]] (Drop von [[Bestiary/NPC Enemies/Bloody Finger Nerijus|Bloody Finger Nerijus]] in der Nähe der Höhle)
+
 ## Runes
 
 ## Hinweise für den DM

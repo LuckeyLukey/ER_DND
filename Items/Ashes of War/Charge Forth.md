@@ -7,6 +7,7 @@ Source: Ash of War for [[Golem Halberd]]
 - Category: Ash of War
 - Activation: Action
 - Usable with: [[Golem Halberd]]
+- Location: [[Regions/Limgrave/Locations/Highroad Cave|Highroad Cave]] (dropped by the [[Bestiary/Creatures/Stone Golem|golem]] at the end)
 - Uses: 2 per Long Rest
 
 ## Effect

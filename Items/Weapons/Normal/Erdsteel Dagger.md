@@ -8,7 +8,7 @@ Source: Elden Ring DnD weapon system
 - Rarity: Normal
 - Upgrade Path: Smithing Stones
 - Recommended Region: Limgrave
-- Location: Open
+- Location: [[Regions/Limgrave/Locations/Fort Haight|Fort Haight]] (reward from [[NPCs/Limgrave/Kenneth Haight|Kenneth Haight]] for retaking the fort)
 - Linked Ash of War: Quickstep
 
 ## Base Stats

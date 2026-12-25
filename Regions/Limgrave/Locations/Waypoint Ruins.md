@@ -10,6 +10,8 @@ Folienanzahl in der ursprünglichen PowerPoint: 7
 
 ## Loot
 
+- [[Glintstone Pebble]] (bei Sorceress Sellen im Keller zu kaufen)
+
 ## Runes
 
 ## Hinweise für den DM
