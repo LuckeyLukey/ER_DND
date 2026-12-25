@@ -36,5 +36,4 @@ Hit: 2d6 + 4 bludgeoning damage.
 
 **Hook Pull (Recharge 5–6).** Ziel (30 ft.) muss DC 14 STR Save bestehen oder wird 15 ft. herangezogen und prone.
 
-Quelle: Legacy/Bestiary.md
 

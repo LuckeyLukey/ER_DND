@@ -34,5 +34,4 @@ Hit: 2d6 + 3 slashing damage.
 **Fire Burst (Recharge 5–6).** 15-ft. Radius, DC 14 DEX Save  
 Hit: 3d6 fire damage.
 
-Quelle: Legacy/Bestiary.md
 

@@ -1,4 +1,4 @@
-﻿# Tunnel von Limgrave
+# Tunnel von Limgrave
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 8
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Tunnel von Limgrave]]
+## Map Presenter
+Präsentation `tunnel-von-limgrave` (8 Bilder)
 
 

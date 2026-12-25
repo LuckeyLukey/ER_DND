@@ -1,4 +1,4 @@
-﻿# Hütte des Kriegermeisters
+# Hütte des Kriegermeisters
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 2
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Hütte des Kriegermeisters]]
+## Map Presenter
+Präsentation `huette-des-kriegermeisters` (2 Bilder)
 
 

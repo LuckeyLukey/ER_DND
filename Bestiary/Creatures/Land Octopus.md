@@ -32,5 +32,4 @@ Hit: 2d6 + 4 bludgeoning damage und Grapple (DC 14).
 
 **Crush.** Gegrappletes Ziel: 2d8 + 4 Schaden.
 
-Quelle: Legacy/Bestiary.md
 

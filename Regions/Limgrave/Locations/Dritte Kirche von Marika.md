@@ -1,4 +1,4 @@
-﻿# Dritte Kirche von Marika
+# Dritte Kirche von Marika
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 3
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Dritte Kirche von Marika]]
+## Map Presenter
+Präsentation `dritte-kirche-von-marika` (3 Bilder)
 
 

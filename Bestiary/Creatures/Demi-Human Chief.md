@@ -32,5 +32,4 @@ Hit: 1d10 + 3 bludgeoning damage.
 
 **Rally (Recharge 5–6).** Alle Demi-Humans dürfen sich bewegen und angreifen (Reaktion).
 
-Quelle: Legacy/Bestiary.md
 

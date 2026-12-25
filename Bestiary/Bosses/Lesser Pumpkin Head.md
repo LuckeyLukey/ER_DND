@@ -33,5 +33,4 @@ Hit: 1d8 + 3 bludgeoning damage.
 
 **Head Slam (Recharge 5–6).** DC 13 STR Save oder 2d10 bludgeoning damage und prone.
 
-Quelle: Legacy/Bestiary.md
 

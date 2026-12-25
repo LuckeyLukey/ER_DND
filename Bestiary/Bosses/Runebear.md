@@ -35,5 +35,4 @@ Hit: 2d10 + 5 piercing damage.
 
 **Roar (Recharge 5–6).** Alle Gegner 15 ft., DC 14 WIS Save oder frightened.
 
-Quelle: Legacy/Bestiary.md
 

@@ -40,5 +40,4 @@ Hit: 1d6 + 4 bludgeoning damage und Ziel muss DC 14 STR Save bestehen oder wird 
 
 **Charge.** Bewegt sich bis zu 20 ft. geradeaus; nächster Angriff verursacht +2d6 Schaden.
 
-Quelle: Legacy/Bestiary.md
 

@@ -56,5 +56,4 @@ Can move through creatures and objects as difficult terrain.
 - HP increases by **+10 per slot level above 2nd**  
 - At 4th level slot: damage becomes **2d8**
 
-Quelle: Legacy/Bestiary.md
 

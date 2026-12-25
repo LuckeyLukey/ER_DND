@@ -37,5 +37,4 @@ Hit: 1d8 + 3 slashing damage.
 
 **Storm Slash (Recharge 5–6).** 15-ft. Linie, DC 13 DEX Save, 3d6 lightning damage (halb bei Erfolg).
 
-Quelle: Legacy/Bestiary.md
 

@@ -1,4 +1,4 @@
-﻿# Niederer Erdenbaum Aufzug
+# Niederer Erdenbaum Aufzug
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 4
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Niederer Erdenbaum Aufzug]]
+## Map Presenter
+Präsentation `niederer-erdenbaum-aufzug` (4 Bilder)
 
 

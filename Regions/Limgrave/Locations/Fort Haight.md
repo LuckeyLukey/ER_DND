@@ -1,4 +1,4 @@
-﻿# Fort Haight
+# Fort Haight
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 8
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Fort Haight]]
+## Map Presenter
+Präsentation `fort-haight` (8 Bilder)
 
 

@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 2
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Sturmhügel Siegelgefängnis]]
+## Map Presenter
+Präsentation `sturmhuegel-siegelgefaengnis` (2 Bilder)
 
 

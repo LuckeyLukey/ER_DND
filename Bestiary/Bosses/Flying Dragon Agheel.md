@@ -45,5 +45,4 @@ Hit: 8d6 fire damage (halb bei Erfolg).
 **Wing Attack.** Alle Gegner in 10 ft., DC 15 DEX Save oder 2d6 Schaden + prone.  
 **Move.** Bewegt sich bis zu halbe Fluggeschwindigkeit.
 
-Quelle: Legacy/Bestiary.md
 

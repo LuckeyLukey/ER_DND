@@ -42,5 +42,4 @@ Hit: 1d10 + 4 slashing damage.
 
 **Wing Charge (Recharge 5–6).** Bewegt sich 30 ft. geradeaus, trifft alle Gegner: 3d8 damage + knockback.
 
-Quelle: Legacy/Bestiary.md
 

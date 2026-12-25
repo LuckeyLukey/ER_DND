@@ -32,5 +32,4 @@ Hit: 1d4 + 2 slashing damage.
 
 **Bleed Strike.** Ziel erleidet zusätzlich 1d4 Schaden am Anfang seines nächsten Zuges.
 
-Quelle: Legacy/Bestiary.md
 

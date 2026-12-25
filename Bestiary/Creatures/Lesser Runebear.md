@@ -33,5 +33,4 @@ Hit: 2d6 + 4 slashing damage.
 **Bite.** +6 to hit  
 Hit: 1d10 + 4 piercing damage.
 
-Quelle: Legacy/Bestiary.md
 

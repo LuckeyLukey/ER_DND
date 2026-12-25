@@ -1,4 +1,4 @@
-﻿# Siegelgefängnis des Bluthundes
+# Siegelgefängnis des Bluthundes
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 3
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Siegelgefängnis des Bluthundes]]
+## Map Presenter
+Präsentation `siegelgefaengnis-des-bluthundes` (3 Bilder)
 
 

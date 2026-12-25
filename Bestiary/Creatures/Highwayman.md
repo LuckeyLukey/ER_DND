@@ -39,5 +39,4 @@ Hit: 1d4 + 3 piercing damage.
 
 **Disengage.**
 
-Quelle: Legacy/Bestiary.md
 

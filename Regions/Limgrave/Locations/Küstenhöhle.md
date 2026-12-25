@@ -1,4 +1,4 @@
-﻿# Küstenhöhle
+# Küstenhöhle
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 8
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Küstenhöhle]]
+## Map Presenter
+Präsentation `kuestenhoehle` (8 Bilder)
 
 

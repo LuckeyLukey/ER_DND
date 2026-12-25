@@ -42,5 +42,4 @@ Hit: 1d10 + 4 slashing damage.
 
 **Shadow Dash (Recharge 5–6).** Bewegt sich 30 ft. ohne Opportunity Attacks.
 
-Quelle: Legacy/Bestiary.md
 

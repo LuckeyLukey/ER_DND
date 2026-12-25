@@ -1,4 +1,4 @@
-﻿# Nebelwald
+# Nebelwald
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: +Ruine) (9
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/Nebelwald]]
+## Map Presenter
+Präsentation `nebelwald` (9 Bilder)
 
 

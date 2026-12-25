@@ -57,5 +57,4 @@ If at least two wolves hit the same target in a round, that target must succeed 
 - Each wolf gains **+5 HP per slot level above 2nd**  
 - At 4th level slot: summon **4 wolves instead of 3**
 
-Quelle: Legacy/Bestiary.md
 

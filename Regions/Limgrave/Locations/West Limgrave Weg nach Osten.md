@@ -1,4 +1,4 @@
-﻿# West Limgrave Weg nach Osten
+# West Limgrave Weg nach Osten
 
 ## Kurzbeschreibung
 
@@ -14,7 +14,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 8
 
 ## Hinweise für den DM
 
-## Verknüpfte Slides
-![[Regions/Limgrave/Slides/West Limgrave Weg nach Osten]]
+## Map Presenter
+Präsentation `west-limgrave-weg-nach-osten` (8 Bilder)
 
 

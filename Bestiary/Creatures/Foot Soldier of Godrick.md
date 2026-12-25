@@ -37,5 +37,4 @@ Hit: 1d6 + 2 piercing damage.
 
 **Shield Block.** +2 AC gegen einen Angriff.
 
-Quelle: Legacy/Bestiary.md
 

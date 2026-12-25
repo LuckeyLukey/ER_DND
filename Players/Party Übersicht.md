@@ -31,5 +31,4 @@ Quelle: Screenshot der aktuellen Party. Einige Charakternamen sind im Screenshot
 
 Die Gruppe ist breit aufgestellt und deckt Nahkampf, Magie und Support bereits auf niedrigen Stufen gut ab. Besonders stark ist die Kombination aus mehreren Frontline-Optionen mit gleichzeitig zwei arkanen Castern und einem Bard als flexibler Unterstützung.
 
-Quelle: Legacy/playerparty_uebersicht.md
 
