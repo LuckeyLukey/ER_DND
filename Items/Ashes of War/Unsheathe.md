@@ -7,6 +7,7 @@ Source: Example Ash of War for [[Uchigatana]]
 - Category: Ash of War
 - Activation: Bonus Action
 - Usable with: Katana
+- Location: [[Regions/Limgrave/Locations/Deathtouched Catacombs|Deathtouched Catacombs]] (comes with the [[Uchigatana]])
 - Uses: 2 per Short Rest
 
 ## Effect

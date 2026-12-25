@@ -7,6 +7,7 @@ Source: Elden Ring DnD item system
 - Item Type: Wondrous Item
 - Rarity: Uncommon
 - Attunement: Yes
+- Location: Sold by the merchant next to [[Regions/Limgrave/Locations/Summonwater Village|Summonwater Village]]
 - D&D Beyond JSON: [[Komisches Banjo.json]]
 - Linked Spell: [[Klänge des Wahns]]
 

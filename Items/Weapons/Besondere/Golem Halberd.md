@@ -8,7 +8,7 @@ Source: Elden Ring DnD weapon system
 - Rarity: Rare
 - Upgrade Path: Smithing Stones
 - Recommended Region: Limgrave
-- Location: Open
+- Location: [[Regions/Limgrave/Locations/Highroad Cave|Highroad Cave]] (dropped by the [[Bestiary/Creatures/Stone Golem|golem]] at the end)
 - Linked Ash of War: [[Charge Forth]]
 - D&D Beyond JSON: [[Golem Halberd.json]]
 

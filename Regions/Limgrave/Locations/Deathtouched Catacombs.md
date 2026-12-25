@@ -10,7 +10,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 11
 
 ## Loot
 
-- [[Uchigatana]]
+- [[Uchigatana]] mit [[Unsheathe]]
 
 ## Runes
 
