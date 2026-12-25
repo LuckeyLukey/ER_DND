@@ -1,5 +1,15 @@
 [
   {
+    "id": "agheel-lake",
+    "name": "Agheel Lake",
+    "region": "limgrave",
+    "x": 59.25,
+    "y": 66.18,
+    "presentationId": "agheel-lake",
+    "visible": false,
+    "category": "other"
+  },
+  {
     "id": "bestial-sanctum",
     "name": "Bestial Sanctum",
     "region": "limgrave",
@@ -20,13 +30,43 @@
     "category": "other"
   },
   {
-    "id": "third-church-of-marika",
-    "name": "Third Church of Marika",
+    "id": "coastal-cave",
+    "name": "Coastal Cave",
     "region": "limgrave",
-    "x": 90.99,
-    "y": 28.4,
-    "presentationId": "third-church-of-marika",
+    "x": 38.37,
+    "y": 69.38,
+    "presentationId": "coastal-cave",
     "visible": true,
+    "category": "other"
+  },
+  {
+    "id": "deathtouched-catacombs",
+    "name": "Deathtouched Catacombs",
+    "region": "limgrave",
+    "x": 55.82,
+    "y": 12.99,
+    "presentationId": "deathtouched-catacombs",
+    "visible": false,
+    "category": "other"
+  },
+  {
+    "id": "dragon-burnt-ruins",
+    "name": "Dragon-Burnt Ruins",
+    "region": "limgrave",
+    "x": 59.15,
+    "y": 72.71,
+    "presentationId": "dragon-burnt-ruins",
+    "visible": true,
+    "category": "other"
+  },
+  {
+    "id": "forlorn-hound-evergaol",
+    "name": "Forlorn Hound Evergaol",
+    "region": "limgrave",
+    "x": 70.97,
+    "y": 94.51,
+    "presentationId": "forlorn-hound-evergaol",
+    "visible": false,
     "category": "other"
   },
   {
@@ -40,13 +80,33 @@
     "category": "other"
   },
   {
-    "id": "coastal-cave",
-    "name": "Coastal Cave",
+    "id": "gatefront-ruins",
+    "name": "Gatefront Ruins",
     "region": "limgrave",
-    "x": 38.37,
-    "y": 69.38,
-    "presentationId": "coastal-cave",
+    "x": 51.62,
+    "y": 45.9,
+    "presentationId": "gatefront-ruins",
     "visible": true,
+    "category": "other"
+  },
+  {
+    "id": "groveside-cave",
+    "name": "Groveside Cave",
+    "region": "limgrave",
+    "x": 43.9,
+    "y": 52.99,
+    "presentationId": "groveside-cave",
+    "visible": false,
+    "category": "other"
+  },
+  {
+    "id": "highroad-cave",
+    "name": "Highroad Cave",
+    "region": "limgrave",
+    "x": 63.25,
+    "y": 7.15,
+    "presentationId": "highroad-cave",
+    "visible": false,
     "category": "other"
   },
   {
@@ -57,6 +117,26 @@
     "y": 66.46,
     "presentationId": "limgrave-start",
     "visible": true,
+    "category": "other"
+  },
+  {
+    "id": "limgrave-tunnels",
+    "name": "Limgrave Tunnels",
+    "region": "limgrave",
+    "x": 53.91,
+    "y": 52.99,
+    "presentationId": "limgrave-tunnels",
+    "visible": false,
+    "category": "other"
+  },
+  {
+    "id": "minor-erdtree-lift",
+    "name": "Minor Erdtree Lift",
+    "region": "limgrave",
+    "x": 87.08,
+    "y": 53.26,
+    "presentationId": "minor-erdtree-lift",
+    "visible": false,
     "category": "other"
   },
   {
@@ -80,33 +160,13 @@
     "category": "other"
   },
   {
-    "id": "waypoint-ruins",
-    "name": "Waypoint Ruins",
+    "id": "murkwater-catacombs",
+    "name": "Murkwater Catacombs",
     "region": "limgrave",
-    "x": 72.69,
-    "y": 64.24,
-    "presentationId": "waypoint-ruins",
-    "visible": true,
-    "category": "other"
-  },
-  {
-    "id": "roundtable-hold",
-    "name": "Roundtable Hold",
-    "region": "limgrave",
-    "x": 9.49,
-    "y": 91.88,
-    "presentationId": "roundtable-hold",
-    "visible": true,
-    "category": "other"
-  },
-  {
-    "id": "summonwater-village",
-    "name": "Summonwater Village",
-    "region": "limgrave",
-    "x": 80.79,
-    "y": 13.68,
-    "presentationId": "summonwater-village",
-    "visible": true,
+    "x": 64.3,
+    "y": 28.13,
+    "presentationId": "murkwater-catacombs",
+    "visible": false,
     "category": "other"
   },
   {
@@ -116,16 +176,6 @@
     "x": 63.82,
     "y": 46.46,
     "presentationId": "murkwater-cave",
-    "visible": true,
-    "category": "other"
-  },
-  {
-    "id": "dragon-burnt-ruins",
-    "name": "Dragon-Burnt Ruins",
-    "region": "limgrave",
-    "x": 59.15,
-    "y": 72.71,
-    "presentationId": "dragon-burnt-ruins",
     "visible": true,
     "category": "other"
   },
@@ -140,12 +190,102 @@
     "category": "other"
   },
   {
-    "id": "gatefront-ruins",
-    "name": "Gatefront Ruins",
+    "id": "roundtable-hold",
+    "name": "Roundtable Hold",
     "region": "limgrave",
-    "x": 51.62,
-    "y": 45.9,
-    "presentationId": "gatefront-ruins",
+    "x": 9.49,
+    "y": 91.88,
+    "presentationId": "roundtable-hold",
+    "visible": true,
+    "category": "other"
+  },
+  {
+    "id": "stormfoot-catacombs",
+    "name": "Stormfoot Catacombs",
+    "region": "limgrave",
+    "x": 38.75,
+    "y": 51.88,
+    "presentationId": "stormfoot-catacombs",
+    "visible": false,
+    "category": "other"
+  },
+  {
+    "id": "stormhill-evergaol",
+    "name": "Stormhill Evergaol",
+    "region": "limgrave",
+    "x": 44.38,
+    "y": 48.4,
+    "presentationId": "stormhill-evergaol",
+    "visible": false,
+    "category": "other"
+  },
+  {
+    "id": "stormveil-castle",
+    "name": "Stormveil Castle",
+    "region": "limgrave",
+    "x": 25.69,
+    "y": 35.21,
+    "presentationId": "stormveil-castle",
+    "visible": false,
+    "category": "other"
+  },
+  {
+    "id": "stormveil-castle-front",
+    "name": "Stormveil Castle Front",
+    "region": "limgrave",
+    "x": 45.52,
+    "y": 41.88,
+    "presentationId": "stormveil-castle-front",
+    "visible": false,
+    "category": "other"
+  },
+  {
+    "id": "stranded-graveyard-back-entrance",
+    "name": "Stranded Graveyard Back Entrance",
+    "region": "limgrave",
+    "x": 54.39,
+    "y": 82.99,
+    "presentationId": "stranded-graveyard-back-entrance",
+    "visible": false,
+    "category": "other"
+  },
+  {
+    "id": "summonwater-village",
+    "name": "Summonwater Village",
+    "region": "limgrave",
+    "x": 80.79,
+    "y": 13.68,
+    "presentationId": "summonwater-village",
+    "visible": true,
+    "category": "other"
+  },
+  {
+    "id": "third-church-of-marika",
+    "name": "Third Church of Marika",
+    "region": "limgrave",
+    "x": 90.99,
+    "y": 28.4,
+    "presentationId": "third-church-of-marika",
+    "visible": true,
+    "category": "other"
+  },
+  {
+    "id": "warmasters-shack",
+    "name": "Warmaster's Shack",
+    "region": "limgrave",
+    "x": 47.81,
+    "y": 26.46,
+    "presentationId": "warmasters-shack",
+    "visible": false,
+    "category": "other"
+  },
+  {
+    "id": "waypoint-ruins",
+    "name": "Waypoint Ruins",
+    "region": "limgrave",
+    "x": 72.69,
+    "y": 64.24,
+    "presentationId": "waypoint-ruins",
     "visible": true,
     "category": "other"
   },
@@ -157,6 +297,16 @@
     "y": 61.18,
     "presentationId": "west-limgrave-coast",
     "visible": true,
+    "category": "other"
+  },
+  {
+    "id": "west-limgrave-road-east",
+    "name": "West Limgrave Road East",
+    "region": "limgrave",
+    "x": 42.56,
+    "y": 27.57,
+    "presentationId": "west-limgrave-road-east",
+    "visible": false,
     "category": "other"
   }
 ]
