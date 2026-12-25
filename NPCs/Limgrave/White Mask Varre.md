@@ -12,8 +12,8 @@
 
 | Phase | Verrät | Verschweigt |
 |---|---|---|
-| 1 – Limgrave | Gruppe ist maidenless, Grace weist den Weg, Two Fingers sind in der Tafelrunde, erst stärker werden und Great Runes sammeln | Dient Mohg, ist Bloody Finger, verachtet die Golden Order, Mohgwyn-Mausoleum |
-| 2 – Nach Godrick | Die Fingers sind nicht unfehlbar, die Tafelrunde folgt alten Dogmen, eigene Wege gehen | Sein Ziel, Mohgs Pläne, Miquella |
+| 1 – Limgrave | Gruppe ist maidenless, Grace weist den Weg, Two Fingers sind in der Roundtable Hold, erst stärker werden und Great Runes sammeln | Dient Mohg, ist Bloody Finger, verachtet die Golden Order, Mohgwyn Dynasty Mausoleum |
+| 2 – Nach Godrick | Die Fingers sind nicht unfehlbar, die Roundtable Hold folgt alten Dogmen, eigene Wege gehen | Sein Ziel, Mohgs Pläne, Miquella |
 | 3 – Liurnia | Fingers kontrollieren die Tarnished, die Golden Order duldet keinen freien Willen, es gibt andere Wege | Volle Loyalität zu Mohg, Formless Mother |
 | 4 – Rose Church | Golden Order hat versagt, er dient einem anderen Lord | Wer der Lord ist, Miquellas Rolle |
 | 5 – Bloody Fingers | Dient Mohg, Lord of Blood, die Golden Order bietet nur Ketten | Mohg hat Miquella entführt, Formless Mother |

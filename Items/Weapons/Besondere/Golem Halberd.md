@@ -1,48 +1,48 @@
 # Golem Halberd
 
-Quelle: Elden-Ring-DnD-Waffensystem
+Source: Elden Ring DnD weapon system
 
-## Kategorie
+## Category
 
-- Waffentyp: Halberd
-- Seltenheit: Besonders
-- Upgrade-Pfad: Schmiedesteine
-- Empfohlene Region: Limgrave
-- Fundort: Offen
-- Verknuepfte Ash of War: [[Charge Forth]]
+- Weapon Type: Halberd
+- Rarity: Rare
+- Upgrade Path: Smithing Stones
+- Recommended Region: Limgrave
+- Location: Open
+- Linked Ash of War: [[Charge Forth]]
 - D&D Beyond JSON: [[Golem Halberd.json]]
 
-## Grundwerte
+## Base Stats
 
-| Eigenschaft | Wert |
+| Property | Value |
 |---|---|
-| Schaden | 1d10 Slashing |
-| Eigenschaften | Heavy, Reach, Two-Handed |
-| Gewicht | Schwer |
-| Reichweite | 10 ft |
-| Voraussetzungen | Strength 15 |
+| Damage | 1d10 Slashing |
+| Properties | Heavy, Reach, Two-Handed |
+| Weight | Heavy |
+| Range | 10 ft |
+| Requirements | Strength 15 |
 
-## Effekt
+## Effect
 
-Wenn du mit der Golem Halberd eine Kreatur triffst, die hoechstens eine Groesse groesser ist als du, kannst du sie einmal pro Zug 5 ft von dir wegschieben.
+When you hit a creature no more than one size larger than you with the Golem Halberd, you can push it 5 ft away from you once per turn.
 
-Wenn das Ziel durch diesen Effekt gegen ein festes Hindernis geschoben wird, erleidet es zusaetzlich 1d4 Bludgeoning Damage.
+If this effect pushes the target into a solid obstacle, it takes an additional 1d4 Bludgeoning Damage.
 
 ## Ash of War
 
-Siehe [[Charge Forth]].
+See [[Charge Forth]].
 
 ## Upgrades
 
-| Upgrade | Bonus | Zusatz |
+| Upgrade | Bonus | Extra |
 |---|---:|---|
-| +0 | +0 | Standardversion |
-| +1 | +1 auf Angriff und Schaden | Schub bleibt unveraendert |
-| +2 | +2 auf Angriff und Schaden | Hindernisschaden wird 1d6 |
-| +3 | +3 auf Angriff und Schaden | Schubdistanz wird 10 ft |
+| +0 | +0 | Standard version |
+| +1 | +1 to attack and damage | Push remains unchanged |
+| +2 | +2 to attack and damage | Obstacle damage becomes 1d6 |
+| +3 | +3 to attack and damage | Push distance becomes 10 ft |
 
-## Hinweise fuer den DM
+## DM Notes
 
-Die Golem Halberd ist als schwere Strength-Waffe fuer Kontrolle und Positionierung gedacht. Sie verursacht soliden Schaden, ist aber vor allem stark, wenn das Gelaende relevant ist.
+The Golem Halberd is meant as a heavy Strength weapon for control and positioning. It deals solid damage, but is strongest when the terrain matters.
 
-Gegen sehr grosse Gegner oder Gegner, die nicht sinnvoll geschoben werden koennen, sollte der Schubeffekt eingeschraenkt oder ignoriert werden.
+Against very large enemies, or enemies that cannot sensibly be pushed, the push effect should be limited or ignored.

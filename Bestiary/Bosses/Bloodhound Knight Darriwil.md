@@ -1,4 +1,4 @@
-﻿# Bloodhound Knight Darriwill
+﻿# Bloodhound Knight Darriwil
 *Medium humanoid, chaotic neutral*
 
 **Armor Class** 17  

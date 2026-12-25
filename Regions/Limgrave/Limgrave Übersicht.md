@@ -4,70 +4,70 @@
 - [[Regions/Limgrave/Locations Übersicht|Locations Übersicht]]
 
 ## Locations
-- [[Regions/Limgrave/Locations/Agheel See|Agheel See]]
-- [[Regions/Limgrave/Locations/Bestien Tempel|Bestien Tempel]]
-- [[Regions/Limgrave/Locations/Boc der Schneider|Boc der Schneider]]
-- [[Regions/Limgrave/Locations/Dritte Kirche von Marika|Dritte Kirche von Marika]]
+- [[Regions/Limgrave/Locations/Agheel Lake|Agheel Lake]]
+- [[Regions/Limgrave/Locations/Bestial Sanctum|Bestial Sanctum]]
+- [[Regions/Limgrave/Locations/Boc the Seamster|Boc the Seamster]]
+- [[Regions/Limgrave/Locations/Third Church of Marika|Third Church of Marika]]
 - [[Regions/Limgrave/Locations/Fort Haight|Fort Haight]]
-- [[Regions/Limgrave/Locations/Hainhöhle|Hainhöhle]]
-- [[Regions/Limgrave/Locations/Hochstraßen-Höhle|Hochstraßen-Höhle]]
-- [[Regions/Limgrave/Locations/Höhle der Gestrandeten Hintereingang|Höhle der Gestrandeten Hintereingang]]
-- [[Regions/Limgrave/Locations/Hütte des Kriegermeisters|Hütte des Kriegermeisters]]
-- [[Regions/Limgrave/Locations/Küstenhöhle|Küstenhöhle]]
+- [[Regions/Limgrave/Locations/Groveside Cave|Groveside Cave]]
+- [[Regions/Limgrave/Locations/Highroad Cave|Highroad Cave]]
+- [[Regions/Limgrave/Locations/Stranded Graveyard Back Entrance|Stranded Graveyard Back Entrance]]
+- [[Regions/Limgrave/Locations/Warmaster's Shack|Warmaster's Shack]]
+- [[Regions/Limgrave/Locations/Coastal Cave|Coastal Cave]]
 - [[Regions/Limgrave/Locations/Limgrave Start|Limgrave Start]]
-- [[Regions/Limgrave/Locations/Nebelwald Händler|Nebelwald Händler]]
-- [[Regions/Limgrave/Locations/Nebelwald|Nebelwald]]
-- [[Regions/Limgrave/Locations/Niederer Erdenbaum Aufzug|Niederer Erdenbaum Aufzug]]
-- [[Regions/Limgrave/Locations/Ruine des Wegpunkts|Ruine des Wegpunkts]]
-- [[Regions/Limgrave/Locations/Siegelgefängnis des Bluthundes|Siegelgefängnis des Bluthundes]]
-- [[Regions/Limgrave/Locations/Stormcastle Front|Stormcastle Front]]
-- [[Regions/Limgrave/Locations/Stormcastle|Stormcastle]]
-- [[Regions/Limgrave/Locations/Sturmfuß-Katakomben|Sturmfuß-Katakomben]]
-- [[Regions/Limgrave/Locations/Sturmhügel Siegelgefängnis|Sturmhügel Siegelgefängnis]]
-- [[Regions/Limgrave/Locations/Tafelrunde|Tafelrunde]]
-- [[Regions/Limgrave/Locations/Todberührte Katakomben|Todberührte Katakomben]]
-- [[Regions/Limgrave/Locations/Totenwasser Dorf|Totenwasser Dorf]]
-- [[Regions/Limgrave/Locations/Trübflusshöhle|Trübflusshöhle]]
-- [[Regions/Limgrave/Locations/Trübflusskatakomben|Trübflusskatakomben]]
-- [[Regions/Limgrave/Locations/Tunnel von Limgrave|Tunnel von Limgrave]]
-- [[Regions/Limgrave/Locations/Verbrannte Ruinen|Verbrannte Ruinen]]
-- [[Regions/Limgrave/Locations/Weg Richtung Dritte Kirche|Weg Richtung Dritte Kirche]]
-- [[Regions/Limgrave/Locations/Wegpunkt Ruinen|Wegpunkt Ruinen]]
-- [[Regions/Limgrave/Locations/West Limgrave Küste|West Limgrave Küste]]
-- [[Regions/Limgrave/Locations/West Limgrave Weg nach Osten|West Limgrave Weg nach Osten]]
+- [[Regions/Limgrave/Locations/Mistwood Merchant|Mistwood Merchant]]
+- [[Regions/Limgrave/Locations/Mistwood|Mistwood]]
+- [[Regions/Limgrave/Locations/Minor Erdtree Lift|Minor Erdtree Lift]]
+- [[Regions/Limgrave/Locations/Waypoint Ruins|Waypoint Ruins]]
+- [[Regions/Limgrave/Locations/Forlorn Hound Evergaol|Forlorn Hound Evergaol]]
+- [[Regions/Limgrave/Locations/Stormveil Castle Front|Stormveil Castle Front]]
+- [[Regions/Limgrave/Locations/Stormveil Castle|Stormveil Castle]]
+- [[Regions/Limgrave/Locations/Stormfoot Catacombs|Stormfoot Catacombs]]
+- [[Regions/Limgrave/Locations/Stormhill Evergaol|Stormhill Evergaol]]
+- [[Regions/Limgrave/Locations/Roundtable Hold|Roundtable Hold]]
+- [[Regions/Limgrave/Locations/Deathtouched Catacombs|Deathtouched Catacombs]]
+- [[Regions/Limgrave/Locations/Summonwater Village|Summonwater Village]]
+- [[Regions/Limgrave/Locations/Murkwater Cave|Murkwater Cave]]
+- [[Regions/Limgrave/Locations/Murkwater Catacombs|Murkwater Catacombs]]
+- [[Regions/Limgrave/Locations/Limgrave Tunnels|Limgrave Tunnels]]
+- [[Regions/Limgrave/Locations/Dragon-Burnt Ruins|Dragon-Burnt Ruins]]
+- [[Regions/Limgrave/Locations/Road to the Third Church of Marika|Road to the Third Church of Marika]]
+- [[Regions/Limgrave/Locations/Gatefront Ruins|Gatefront Ruins]]
+- [[Regions/Limgrave/Locations/West Limgrave Coast|West Limgrave Coast]]
+- [[Regions/Limgrave/Locations/West Limgrave Road East|West Limgrave Road East]]
 
 
 ## Bilderordner
-- Agheel See (3 Bilder)
-- Bestien Tempel (5 Bilder)
-- Boc der Schneider (2 Bilder)
-- Dritte Kirche von Marika (3 Bilder)
+- Agheel Lake (3 Bilder)
+- Bestial Sanctum (5 Bilder)
+- Boc the Seamster (2 Bilder)
+- Third Church of Marika (3 Bilder)
 - Fort Haight (8 Bilder)
-- Hainhöhle (5 Bilder)
-- Hochstraßen-Höhle (11 Bilder)
-- Höhle der Gestrandeten Hintereingang (3 Bilder)
-- Hütte des Kriegermeisters (2 Bilder)
+- Groveside Cave (5 Bilder)
+- Highroad Cave (11 Bilder)
+- Stranded Graveyard Back Entrance (3 Bilder)
+- Warmaster's Shack (2 Bilder)
 - Intro (44 Bilder)
-- Küstenhöhle (8 Bilder)
+- Coastal Cave (8 Bilder)
 - Limgrave Start (9 Bilder)
-- Nebelwald (9 Bilder)
-- Nebelwald Händler (1 Bilder)
-- Niederer Erdenbaum Aufzug (4 Bilder)
-- Ruine des Wegpunkts (7 Bilder)
-- Siegelgefängnis des Bluthundes (3 Bilder)
-- Stormcastle (3 Bilder)
-- Stormcastle Front (10 Bilder)
-- Sturmfuß-Katakomben (9 Bilder)
-- Sturmhügel Siegelgefängnis (2 Bilder)
-- Tafelrunde (9 Bilder)
-- Todberührte Katakomben (11 Bilder)
-- Totenwasser Dorf (12 Bilder)
-- Trübflusshöhle (7 Bilder)
-- Trübflusskatakomben (6 Bilder)
-- Tunnel von Limgrave (8 Bilder)
-- Verbrannte Ruinen (5 Bilder)
-- Weg Richtung Dritte Kirche (4 Bilder)
-- Wegpunkt Ruinen (9 Bilder)
-- West Limgrave Küste (6 Bilder)
-- West Limgrave Weg nach Osten (8 Bilder)
+- Mistwood (9 Bilder)
+- Mistwood Merchant (1 Bilder)
+- Minor Erdtree Lift (4 Bilder)
+- Waypoint Ruins (7 Bilder)
+- Forlorn Hound Evergaol (3 Bilder)
+- Stormveil Castle (3 Bilder)
+- Stormveil Castle Front (10 Bilder)
+- Stormfoot Catacombs (9 Bilder)
+- Stormhill Evergaol (2 Bilder)
+- Roundtable Hold (9 Bilder)
+- Deathtouched Catacombs (11 Bilder)
+- Summonwater Village (12 Bilder)
+- Murkwater Cave (7 Bilder)
+- Murkwater Catacombs (6 Bilder)
+- Limgrave Tunnels (8 Bilder)
+- Dragon-Burnt Ruins (5 Bilder)
+- Road to the Third Church of Marika (4 Bilder)
+- Gatefront Ruins (9 Bilder)
+- West Limgrave Coast (6 Bilder)
+- West Limgrave Road East (8 Bilder)
 

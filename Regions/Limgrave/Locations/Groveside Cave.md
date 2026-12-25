@@ -1,4 +1,4 @@
-# Hainhöhle
+# Groveside Cave
 
 ## Kurzbeschreibung
 
@@ -10,7 +10,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 5
 
 ## Loot
 
-## Runen
+## Runes
 
 ## Hinweise für den DM
 

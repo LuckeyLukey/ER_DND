@@ -1,4 +1,4 @@
-# Todberührte Katakomben
+# Highroad Cave
 
 ## Kurzbeschreibung
 
@@ -10,13 +10,11 @@ Folienanzahl in der ursprünglichen PowerPoint: 11
 
 ## Loot
 
-- [[Uchigatana]]
-
-## Runen
+## Runes
 
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `todberuehrte-katakomben` (11 Bilder)
+Präsentation `hochstrassen-hoehle` (11 Bilder)
 
 

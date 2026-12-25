@@ -4,7 +4,7 @@
 
 ## Am Tisch
 - **Rolle:** Auftraggeberin einer großen Questline, mögliches Ende (Age of Stars)
-- **Wo:** Limgrave als „Renna“ (Kirche von Elleh, nachts), später Rannis Turm in den Three Sisters, Liurnia
+- **Wo:** Limgrave als „Renna“ (Church of Elleh, nachts), später Ranni's Rise in den Three Sisters, Liurnia
 - **Angebot:** Spirit Calling Bell (als Renna), später die Suche nach dem Fingerslayer Blade, Dienst bei ihr
 - **Spielweise:** Kühl, distanziert, rätselhaft. Weder Heldin noch Bösewicht: Sie organisierte die Night of the Black Knives, stahl Teile der Rune of Death, tötete damit ihren eigenen Körper und verursachte Godwyns Seelentod. Das frühestens nach Nokron, besser erst gegen Ende enthüllen. Ihr Ziel ist die Befreiung der Welt von göttlicher Kontrolle, nicht Macht.
 

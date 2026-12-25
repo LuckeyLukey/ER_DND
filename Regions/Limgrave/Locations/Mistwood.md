@@ -1,4 +1,4 @@
-# Nebelwald
+# Mistwood
 
 ## Kurzbeschreibung
 
@@ -10,7 +10,7 @@ Folienanzahl in der ursprünglichen PowerPoint: +Ruine) (9
 
 ## Loot
 
-## Runen
+## Runes
 
 ## Hinweise für den DM
 

@@ -12,7 +12,7 @@ _Spell Level [Cantrip / 1st–9th]_
 
 **Duration:** [Instantaneous / Concentration / X Minuten]
 
-**Rarity (optional):** [Normal / Selten / Legendär]
+**Rarity (optional):** [Normal / Rare / Legendary]
 
 **Spell Lists:** [Wizard, Sorcerer, Cleric, Druid, Paladin, Warlock, Bard]
 
@@ -348,7 +348,7 @@ _Beschreibung_
 
 ## Kaufpreis
 
-[X Runen]
+[X Runes]
 
 ---
 

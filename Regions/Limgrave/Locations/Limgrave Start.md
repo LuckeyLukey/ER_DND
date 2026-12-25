@@ -10,7 +10,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 9
 
 ## Loot
 
-## Runen
+## Runes
 
 ## Hinweise für den DM
 

@@ -1,4 +1,4 @@
-# Siegelgefängnis des Bluthundes
+# Stranded Graveyard Back Entrance
 
 ## Kurzbeschreibung
 
@@ -10,11 +10,11 @@ Folienanzahl in der ursprünglichen PowerPoint: 3
 
 ## Loot
 
-## Runen
+## Runes
 
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `siegelgefaengnis-des-bluthundes` (3 Bilder)
+Präsentation `hoehle-der-gestrandeten-hintereingang` (3 Bilder)
 
 

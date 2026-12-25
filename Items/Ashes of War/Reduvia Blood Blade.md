@@ -1,34 +1,34 @@
 # Reduvia Blood Blade
 
-Quelle: Ash of War fuer [[Reduvia]]
+Source: Ash of War for [[Reduvia]]
 
-## Typ
+## Type
 
-- Kategorie: Ash of War
-- Aktionstyp: Action
-- Verwendbar mit: [[Reduvia]]
-- Uses: Proficiency Bonus pro Long Rest
+- Category: Ash of War
+- Activation: Action
+- Usable with: [[Reduvia]]
+- Uses: Proficiency Bonus per Long Rest
 
-## Effekt
+## Effect
 
-Du schneidest dich mit Reduvia und schleuderst eine kurze Blutklinge auf ein Ziel innerhalb von 30 ft.
+You cut yourself with Reduvia and hurl a short blade of blood at a target within 30 ft.
 
-Fuehre einen Ranged Weapon Attack mit Reduvia gegen das Ziel aus. Bei einem Treffer erleidet das Ziel 1d6 Necrotic Damage und erhaelt **2 Bloodmarks**.
+Make a Ranged Weapon Attack with Reduvia against the target. On a hit, the target takes 1d6 Necrotic Damage and gains **2 Bloodmarks**.
 
-Bloodmarks folgen den Regeln von [[Campaign/Status Effekte/Blood Loss|Blood Loss]].
+Bloodmarks follow the rules for [[Campaign/Status Effekte/Blood Loss|Blood Loss]].
 
-Du verlierst nach dem Angriff 1 HP. Dieser HP-Verlust kann nicht reduziert werden.
+You lose 1 HP after the attack. This HP loss cannot be reduced.
 
-## Upgrade-Skalierung
+## Upgrade Scaling
 
-| Waffenbonus | Zusatzschaden |
+| Weapon Bonus | Extra Damage |
 |---|---:|
-| +0 oder +1 | 1d6 Necrotic |
+| +0 or +1 | 1d6 Necrotic |
 | +2 | 2d6 Necrotic |
 | +3 | 3d6 Necrotic |
 
-## Hinweise fuer den DM
+## DM Notes
 
-Reduvia Blood Blade soll Reduvia zu einer gefaehrlichen, aber leicht riskanten Blood-Loss-Waffe machen. Der eigene HP-Verlust ist klein, verhindert aber, dass die Faehigkeit voellig kostenlos wirkt.
+Reduvia Blood Blade is meant to make Reduvia a dangerous but slightly risky Blood Loss weapon. The self-inflicted HP loss is small, but keeps the ability from feeling completely free.
 
-Wenn die Gruppe viele Short Rests macht, bleibt Long Rest als Reset bewusst restriktiver.
+If the party takes many Short Rests, Long Rest remains the deliberately more restrictive reset.

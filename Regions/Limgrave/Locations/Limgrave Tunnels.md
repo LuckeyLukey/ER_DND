@@ -1,4 +1,4 @@
-# Tunnel von Limgrave
+# Limgrave Tunnels
 
 ## Kurzbeschreibung
 
@@ -10,7 +10,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 8
 
 ## Loot
 
-## Runen
+## Runes
 
 ## Hinweise für den DM
 

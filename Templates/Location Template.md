@@ -20,7 +20,7 @@
 ## Loot
 - 
 
-## Runen
+## Runes
 - Gesamt: 
 
 ## Hinweise für den DM

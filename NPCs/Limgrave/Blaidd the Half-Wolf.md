@@ -4,8 +4,8 @@
 
 ## Am Tisch
 - **Rolle:** Rannis Leibwächter, Verbündeter und möglicher Begleiter im Kampf
-- **Wo:** Limgrave (sucht Darriwil, [[Regions/Limgrave/Locations/Siegelgefängnis des Bluthundes|Siegelgefängnis des Bluthundes]]), später Rannis Turm und Nokron
-- **Angebot:** Gemeinsame Jagd auf [[Bestiary/Bosses/Bloodhound Knight Darriwill|Bloodhound Knight Darriwil]], Kontakt zu Ranni
+- **Wo:** Limgrave (sucht Darriwil, [[Regions/Limgrave/Locations/Forlorn Hound Evergaol|Forlorn Hound Evergaol]]), später Ranni's Rise und Nokron
+- **Angebot:** Gemeinsame Jagd auf [[Bestiary/Bosses/Bloodhound Knight Darriwil|Bloodhound Knight Darriwil]], Kontakt zu Ranni
 - **Spielweise:** Direkt, ehrlich, respektiert Stärke. Ist ein Shadow der Two Fingers, gebaut, um Ranni zu bewachen und notfalls zu töten. Weil er sie nie verrät, zerbricht er am Ende und verfällt dem Wahnsinn.
 
 ## Nach Kampagnenphase

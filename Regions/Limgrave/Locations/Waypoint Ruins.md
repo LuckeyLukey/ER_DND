@@ -1,4 +1,4 @@
-# Ruine des Wegpunkts
+# Waypoint Ruins
 
 ## Kurzbeschreibung
 
@@ -10,7 +10,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 7
 
 ## Loot
 
-## Runen
+## Runes
 
 ## Hinweise für den DM
 

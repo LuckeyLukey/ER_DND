@@ -1,4 +1,4 @@
-# Nebelwald Händler
+# Mistwood Merchant
 
 ## Kurzbeschreibung
 
@@ -10,7 +10,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 1
 
 ## Loot
 
-## Runen
+## Runes
 
 ## Hinweise für den DM
 

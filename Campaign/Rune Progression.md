@@ -12,9 +12,9 @@
 - Mountaintop of the Giants: 11–13  
 - Farum Azula: 13–14
 
-## Benötigte Runen pro Level
+## Benötigte Runes pro Level
 
-| Level | Benötigte Runen |
+| Level | Benötigte Runes |
 |-------:|-----------------:|
 | 1 | 0 (Start Level) |
 | 2 | 1 000 |

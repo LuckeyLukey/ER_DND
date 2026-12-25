@@ -4,7 +4,7 @@
 
 ## Am Tisch
 - **Rolle:** Selbsternannter Erbe von [[Regions/Limgrave/Locations/Fort Haight|Fort Haight]], Auftraggeber
-- **Wo:** Ruine östlich der Hütte des Künstlers → später Fort Haight → nach Godrick in Stormveil
+- **Wo:** Ruine östlich der Artist's Shack → später Fort Haight → nach Godrick in Stormveil
 - **Angebot:** Fort Haight zurückerobern (Anführer: Godrick Knight) → Belohnung [[Items/Weapons/Normal/Erdsteel Dagger|Erdsteel Dagger]]
 - **Spielweise:** Eingebildet und förmlich, will Ordnung statt Heldentum. Kennt seine Grenzen besser, als er zugibt.
 

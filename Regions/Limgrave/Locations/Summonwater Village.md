@@ -1,4 +1,4 @@
-# Totenwasser Dorf
+# Summonwater Village
 
 ## Kurzbeschreibung
 
@@ -10,7 +10,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 12
 
 ## Loot
 
-## Runen
+## Runes
 
 ## Hinweise für den DM
 

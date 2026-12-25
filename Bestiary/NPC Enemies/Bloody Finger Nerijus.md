@@ -90,7 +90,7 @@ Wenn ein Nahkampfangriff Nerijus verfehlt, darf er sich bis zu 10 ft. bewegen.
 
 - **Reduvia**
 - **Furlcalling Finger Remedy**
-- **600 Runen**
+- **600 Runes**
 
 ---
 

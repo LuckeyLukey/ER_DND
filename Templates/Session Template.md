@@ -5,14 +5,14 @@
 - **Geplante Orte:** 
 - **Mögliche Kämpfe:** 
 - **NPCs:** 
-- **Loot/Runen bereit:** 
+- **Loot/Runes bereit:** 
 
 ## Recap
 - 
 
 ## Party-Stand
 - **Level:** 
-- **Runen:** 
+- **Runes:** 
 - **Wichtige Items:** 
 
 ## Offene Fäden
