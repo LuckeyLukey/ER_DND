@@ -15,6 +15,6 @@ Folienanzahl in der ursprünglichen PowerPoint: 3
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `agheel-see` (3 Bilder)
+Präsentation `agheel-lake` (3 Bilder)
 
 

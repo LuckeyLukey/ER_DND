@@ -15,6 +15,6 @@ Folienanzahl in der ursprünglichen PowerPoint: 4
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `stormcastle` (3 Bilder)
+Präsentation `stormveil-castle` (3 Bilder)
 
 

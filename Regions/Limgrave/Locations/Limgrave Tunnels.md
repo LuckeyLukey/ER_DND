@@ -15,6 +15,6 @@ Folienanzahl in der ursprünglichen PowerPoint: 8
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `tunnel-von-limgrave` (8 Bilder)
+Präsentation `limgrave-tunnels` (8 Bilder)
 
 

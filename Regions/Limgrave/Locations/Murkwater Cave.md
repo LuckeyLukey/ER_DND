@@ -15,6 +15,6 @@ Folienanzahl in der ursprünglichen PowerPoint: 7
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `truebflusshoehle` (7 Bilder)
+Präsentation `murkwater-cave` (7 Bilder)
 
 

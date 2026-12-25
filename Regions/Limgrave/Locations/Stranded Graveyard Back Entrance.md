@@ -15,6 +15,6 @@ Folienanzahl in der ursprünglichen PowerPoint: 3
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `hoehle-der-gestrandeten-hintereingang` (3 Bilder)
+Präsentation `stranded-graveyard-back-entrance` (3 Bilder)
 
 

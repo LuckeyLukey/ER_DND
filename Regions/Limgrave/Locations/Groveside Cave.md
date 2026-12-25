@@ -15,6 +15,6 @@ Folienanzahl in der ursprünglichen PowerPoint: 5
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `hainhoehle` (5 Bilder)
+Präsentation `groveside-cave` (5 Bilder)
 
 

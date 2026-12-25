@@ -15,6 +15,6 @@ Folienanzahl in der ursprünglichen PowerPoint: 9
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `sturmfuss-katakomben` (9 Bilder)
+Präsentation `stormfoot-catacombs` (9 Bilder)
 
 

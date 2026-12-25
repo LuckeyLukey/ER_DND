@@ -15,6 +15,6 @@ Folienanzahl in der ursprünglichen PowerPoint: 8
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `west-limgrave-weg-nach-osten` (8 Bilder)
+Präsentation `west-limgrave-road-east` (8 Bilder)
 
 

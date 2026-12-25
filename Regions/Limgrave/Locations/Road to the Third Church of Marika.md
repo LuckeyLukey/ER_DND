@@ -15,6 +15,6 @@ Folienanzahl in der ursprünglichen PowerPoint: 4
 ## Hinweise für den DM
 
 ## Map Presenter
-Präsentation `weg-richtung-dritte-kirche` (4 Bilder)
+Präsentation `road-to-the-third-church-of-marika` (4 Bilder)
 
 
