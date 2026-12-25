@@ -10,6 +10,8 @@ Folienanzahl in der ursprünglichen PowerPoint: 8
 
 ## Loot
 
+- [[Dragonmaw]] (Church of Dragon Communion hinter der Höhle, 1 Dragon Heart am Altar)
+
 ## Runes
 
 ## Hinweise für den DM

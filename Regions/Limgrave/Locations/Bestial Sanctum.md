@@ -10,6 +10,8 @@ Folienanzahl in der ursprünglichen PowerPoint: 5
 
 ## Loot
 
+- [[Bestial Vitality]] (von Gurranq, Beast Clergyman, für die dritte Deathroot)
+
 ## Runes
 
 ## Hinweise für den DM

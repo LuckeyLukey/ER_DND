@@ -11,6 +11,8 @@ Folienanzahl in der ursprünglichen PowerPoint: 9
 ## Loot
 
 - [[Lone Wolf Ashes]] (von [[NPCs/Liurnia/Ranni the Witch|Renna]] in der Church of Elleh, zusammen mit der Spirit Calling Bell)
+- [[Golden Halberd]] mit [[Golden Vow]] (Drop vom [[Bestiary/Bosses/Tree Sentinel|Tree Sentinel]])
+- [[Spirit Calling Bell]] (von [[NPCs/Liurnia/Ranni the Witch|Renna]] in der Church of Elleh)
 
 ## Runes
 

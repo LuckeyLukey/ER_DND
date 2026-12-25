@@ -10,6 +10,8 @@ Folienanzahl in der ursprünglichen PowerPoint: 9
 
 ## Loot
 
+- [[Heal]] und [[Rejection]] (bei Brother Corhyn zu kaufen)
+
 ## Runes
 
 ## Hinweise für den DM

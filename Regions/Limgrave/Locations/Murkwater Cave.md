@@ -11,6 +11,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 7
 ## Loot
 
 - [[Reduvia]] mit [[Reduvia Blood Blade]] (Drop von [[Bestiary/NPC Enemies/Bloody Finger Nerijus|Bloody Finger Nerijus]] in der Nähe der Höhle)
+- [[Margit's Shackle]] (bei Patches zu kaufen)
 
 ## Runes
 

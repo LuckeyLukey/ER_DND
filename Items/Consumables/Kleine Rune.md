@@ -1,0 +1,14 @@
+# Kleine Rune
+
+Source: [D&D Beyond](https://www.dndbeyond.com/homebrew/creations/view?entityTypeId=112130694&id=11465770) homebrew
+
+## Category
+
+- Item Type: Wondrous Item
+- Rarity: Common
+- Attunement: No
+- Location: Open
+
+## Description
+
+A small Rune. D&D Beyond does not list a value.
