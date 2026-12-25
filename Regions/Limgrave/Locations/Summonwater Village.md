@@ -10,7 +10,7 @@ Folienanzahl in der ursprünglichen PowerPoint: 12
 
 ## Loot
 
-- [[Komisches Banjo]] (beim Händler neben dem Dorf zu kaufen)
+- [[Komisches Banjo]] mit [[Klänge des Wahns]] (beim Händler neben dem Dorf zu kaufen)
 
 ## Runes
 
