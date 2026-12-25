@@ -9,7 +9,7 @@ Source: Elden Ring DnD weapon system
 - Upgrade Path: Smithing Stones
 - Recommended Region: Limgrave
 - Location: [[Regions/Limgrave/Locations/Fort Haight|Fort Haight]] (reward from [[NPCs/Limgrave/Kenneth Haight|Kenneth Haight]] for retaking the fort)
-- Linked Ash of War: Quickstep
+- Linked Ash of War: [[Quickstep]]
 
 ## Base Stats
 
@@ -29,7 +29,7 @@ When you hit a target with the Erdsteel Dagger, you can deal additional Radiant 
 
 ## Ash of War
 
-Quickstep: As a Bonus Action, you can move 10 ft without provoking Opportunity Attacks from creatures you can see.
+[[Quickstep]]: As a Bonus Action, you can move 10 ft without provoking Opportunity Attacks from creatures you can see.
 
 You can use Quickstep a number of times per Long Rest equal to your Proficiency Bonus.
 

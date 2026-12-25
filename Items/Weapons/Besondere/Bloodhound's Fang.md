@@ -23,10 +23,8 @@ Source: [D&D Beyond](https://www.dndbeyond.com/homebrew/creations/view?entityTyp
 
 **Bloodhound's Grace:** You gain +5 ft Movement while wielding this weapon.
 
+When you hit a creature with Bloodhound's Fang, it gains **2 Bloodmarks**. Bloodmarks follow the rules for [[Campaign/Status Effekte/Blood Loss|Blood Loss]].
+
 ## Ash of War
 
 See [[Bloodhound's Finesse]].
-
-## DM Notes
-
-The [[Campaign/Status Effekte/Blood Loss|Blood Loss]] rules give Bloodhound's Fang 2 Bloodmarks per hit. The D&D Beyond entry does not mention this.

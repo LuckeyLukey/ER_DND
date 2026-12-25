@@ -8,13 +8,13 @@ Source: Example Ash of War for [[Uchigatana]]
 - Activation: Bonus Action
 - Usable with: Katana
 - Location: [[Regions/Limgrave/Locations/Deathtouched Catacombs|Deathtouched Catacombs]] (comes with the [[Uchigatana]])
-- Uses: 2 per Short Rest
+- Uses: 2 per Long Rest
 
 ## Effect
 
 You enter a drawn combat stance until the start of your next turn.
 
-When you hit with a katana while in this stance, you deal an extra 1d8 Slashing Damage. If the attack hits a creature affected by Blood Loss, the hit counts as one additional Bloodmark.
+When you hit with a katana while in this stance, you deal an extra 1d8 Slashing Damage. The hit also creates 1 additional Bloodmark (see [[Campaign/Status Effekte/Blood Loss|Blood Loss]]).
 
 ## Upgrade Scaling
 

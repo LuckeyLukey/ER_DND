@@ -23,11 +23,11 @@ Source: Example weapon for the Elden Ring DnD weapon system
 
 ## Effect
 
-When you hit with the Uchigatana, you can place one additional Bloodmark on the target once per turn.
+When you hit a creature with the Uchigatana, it gains **1 Bloodmark**.
 
-If a target has 3 Bloodmarks, it takes an additional 2d6 Necrotic Damage at the end of your turn. All Bloodmarks on that target are then removed.
+Bloodmarks follow the rules for [[Campaign/Status Effekte/Blood Loss|Blood Loss]]: when a creature reaches its individual Bloodmark threshold, it loses 15% of its maximum HP and all of its Bloodmarks are removed.
 
-Constructs, undead and creatures without blood are immune to this effect unless the DM decides otherwise.
+Constructs, undead and creatures without blood are generally immune to Blood Loss unless the DM decides otherwise.
 
 ## Ash of War
 
@@ -38,9 +38,9 @@ See [[Unsheathe]].
 | Upgrade | Bonus | Extra |
 |---|---:|---|
 | +0 | +0 | Standard version |
-| +1 | +1 to attack and damage | Blood Loss remains unchanged |
-| +2 | +2 to attack and damage | Blood Loss damage becomes 3d6 |
-| +3 | +3 to attack and damage | Blood Loss damage becomes 4d6 |
+| +1 | +1 to attack and damage | Bloodmark buildup remains unchanged |
+| +2 | +2 to attack and damage | Once per Long Rest, a hit with the Uchigatana creates 2 Bloodmarks instead of 1 |
+| +3 | +3 to attack and damage | The extra +2 effect can be used twice per Long Rest |
 
 ## DM Notes
 
