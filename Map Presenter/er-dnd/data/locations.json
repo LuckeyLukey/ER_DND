@@ -1,0 +1,162 @@
+[
+  {
+    "id": "bestial-sanctum",
+    "name": "Bestial Sanctum",
+    "region": "limgrave",
+    "x": 92.71,
+    "y": 24.38,
+    "presentationId": "bestial-sanctum",
+    "visible": true,
+    "category": "other"
+  },
+  {
+    "id": "boc-the-seamster",
+    "name": "Boc the Seamster",
+    "region": "limgrave",
+    "x": 60.96,
+    "y": 49.79,
+    "presentationId": "boc-the-seamster",
+    "visible": true,
+    "category": "other"
+  },
+  {
+    "id": "third-church-of-marika",
+    "name": "Third Church of Marika",
+    "region": "limgrave",
+    "x": 90.99,
+    "y": 28.4,
+    "presentationId": "third-church-of-marika",
+    "visible": true,
+    "category": "other"
+  },
+  {
+    "id": "fort-haight",
+    "name": "Fort Haight",
+    "region": "limgrave",
+    "x": 94.71,
+    "y": 70.35,
+    "presentationId": "fort-haight",
+    "visible": true,
+    "category": "other"
+  },
+  {
+    "id": "coastal-cave",
+    "name": "Coastal Cave",
+    "region": "limgrave",
+    "x": 38.37,
+    "y": 69.38,
+    "presentationId": "coastal-cave",
+    "visible": true,
+    "category": "other"
+  },
+  {
+    "id": "limgrave-start",
+    "name": "Limgrave Start",
+    "region": "limgrave",
+    "x": 46.19,
+    "y": 66.46,
+    "presentationId": "limgrave-start",
+    "visible": true,
+    "category": "other"
+  },
+  {
+    "id": "mistwood",
+    "name": "Mistwood",
+    "region": "limgrave",
+    "x": 81.94,
+    "y": 54.1,
+    "presentationId": "mistwood",
+    "visible": true,
+    "category": "other"
+  },
+  {
+    "id": "mistwood-merchant",
+    "name": "Mistwood Merchant",
+    "region": "limgrave",
+    "x": 87.27,
+    "y": 63.4,
+    "presentationId": "mistwood-merchant",
+    "visible": true,
+    "category": "other"
+  },
+  {
+    "id": "waypoint-ruins",
+    "name": "Waypoint Ruins",
+    "region": "limgrave",
+    "x": 72.69,
+    "y": 64.24,
+    "presentationId": "waypoint-ruins",
+    "visible": true,
+    "category": "other"
+  },
+  {
+    "id": "roundtable-hold",
+    "name": "Roundtable Hold",
+    "region": "limgrave",
+    "x": 9.49,
+    "y": 91.88,
+    "presentationId": "roundtable-hold",
+    "visible": true,
+    "category": "other"
+  },
+  {
+    "id": "summonwater-village",
+    "name": "Summonwater Village",
+    "region": "limgrave",
+    "x": 80.79,
+    "y": 13.68,
+    "presentationId": "summonwater-village",
+    "visible": true,
+    "category": "other"
+  },
+  {
+    "id": "murkwater-cave",
+    "name": "Murkwater Cave",
+    "region": "limgrave",
+    "x": 63.82,
+    "y": 46.46,
+    "presentationId": "murkwater-cave",
+    "visible": true,
+    "category": "other"
+  },
+  {
+    "id": "dragon-burnt-ruins",
+    "name": "Dragon-Burnt Ruins",
+    "region": "limgrave",
+    "x": 59.15,
+    "y": 72.71,
+    "presentationId": "dragon-burnt-ruins",
+    "visible": true,
+    "category": "other"
+  },
+  {
+    "id": "road-to-the-third-church-of-marika",
+    "name": "Road to the Third Church of Marika",
+    "region": "limgrave",
+    "x": 78.6,
+    "y": 37.57,
+    "presentationId": "road-to-the-third-church-of-marika",
+    "visible": true,
+    "category": "other"
+  },
+  {
+    "id": "gatefront-ruins",
+    "name": "Gatefront Ruins",
+    "region": "limgrave",
+    "x": 51.62,
+    "y": 45.9,
+    "presentationId": "gatefront-ruins",
+    "visible": true,
+    "category": "other"
+  },
+  {
+    "id": "west-limgrave-coast",
+    "name": "West Limgrave Coast",
+    "region": "limgrave",
+    "x": 35.03,
+    "y": 61.18,
+    "presentationId": "west-limgrave-coast",
+    "visible": true,
+    "category": "other"
+  }
+]
